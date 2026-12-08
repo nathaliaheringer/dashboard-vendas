@@ -285,11 +285,21 @@ CAMP_META = {
     "[FPI] [Alcance] [Últimos Dias] [Quente] - ABO":                {"prod":"FPI","aud":"Quente","creat":"Vídeos","obj":"sales","status":"PAUSED","freq":1.30},
     "[FPI] [Alcance] [Últimos Dias] [2] [Quente] - ABO":            {"prod":"FPI","aud":"Quente","creat":"Vídeos","obj":"sales","status":"ACTIVE","freq":1.30},
     "[FPI] [LIVE] [Quente] - CBO":                                  {"prod":"FPI","aud":"Quente","creat":"Misto","obj":"sales","status":"ACTIVE","freq":1.30},
+    # Adicionadas em 08/dez/2026 — lançamento Combo Base Clínica / Black Friday
+    # (17/nov–01/dez). Sem aba DADOS na planilha: spend vem do ads_daily.csv
+    # (ADS_SPEND_CAMPS), fora do totals.spend. Vendas por UTM direta; as BF26
+    # LEAD e as de Alcance captam lead/lembrete e as vendas chegam pelo WhatsApp
+    # (UTM BF1126), então ficam com 0 vendas atribuídas — esperado.
+    "[BF26] [LEAD] [Vídeos] [Quente] - ABO":                        {"prod":"CBC","aud":"Quente","creat":"Vídeos","obj":"sales","status":"PAUSED","freq":1.30},
+    "[BF26] [LEAD] [Estáticos] [Quente] - ABO":                     {"prod":"CBC","aud":"Quente","creat":"Estáticos","obj":"sales","status":"PAUSED","freq":1.30},
+    "[Black Friday] [Alcance] [Lembretes] [Quente] - ABO":          {"prod":"CBC","aud":"Quente","creat":"Estáticos","obj":"sales","status":"PAUSED","freq":1.30},
+    "[CBC] [Vendas] [Carrinho] [Quente] - CBO":                     {"prod":"CBC","aud":"Quente","creat":"Misto","obj":"sales","status":"PAUSED","freq":1.30},
+    "[CBC] [Alcance] [Carrinho] [Quente] - CBO":                    {"prod":"CBC","aud":"Quente","creat":"Estáticos","obj":"sales","status":"PAUSED","freq":1.30},
 }
 # Campanhas cujo spend NÃO está em nenhuma aba DADOS da planilha. O spend delas
 # sai do ads_daily.csv (soma dos anúncios por dia) e entra só na aba Campanhas
 # (meta_by_camp/camps_dia) — fica FORA do totals.spend e do ROAS consolidado.
-ADS_SPEND_CAMPS = {c for c,m in CAMP_META.items() if m['prod']=='FPI'} | {"[Imersão] [Alcance] [Quente] - ABO"}
+ADS_SPEND_CAMPS = {c for c,m in CAMP_META.items() if m['prod'] in ('FPI','CBC')} | {"[Imersão] [Alcance] [Quente] - ABO"}
 FPI_CAMPS = [c for c,m in CAMP_META.items() if m['prod']=='FPI']
 def is_fpi_t10(p): return 'Primeira Infância - Turma 10' in str(p)
 
@@ -1286,7 +1296,16 @@ def _ad_base(name):
 # Hubla às vezes vem sem espaços ("[RE]AD-V:09" em vez de "[RE] AD-V: 09"), e aí
 # a venda não casava com a linha do ads_daily.csv e sumia da tabela de anúncios.
 # Descarta tudo que não é [a-z0-9] ASCII dos DOIS lados do join.
-def _ad_key(name): return re.sub(r'[^a-z0-9]', '', _ad_base(name).lower())
+# Campanhas de lançamento (CBC, IFE) gravam a UTM Conteúdo como
+# "{{adset.name}}_{{ad.name}}" ("[CBC] 00 - Listas..._[CBC] AD-V: 01"). Descarta o
+# prefixo do conjunto só quando o sufixo tem cara de nome de anúncio ("[TAG] AD-X:"),
+# p/ não mexer em nomes que já têm "_" (ex.: "[PSI] AD13_PSIVendas_Set").
+_ADSET_PREFIX_RE = re.compile(r'^.*_(\[[^\]]+\][\s+]*AD-[A-Za-z]+:.*)$')
+def _ad_key(name):
+    s = str(name or '')
+    m = _ADSET_PREFIX_RE.match(s)
+    if m: s = m.group(1)
+    return re.sub(r'[^a-z0-9]', '', _ad_base(s).lower())
 
 ad_day_hubla = defaultdict(lambda: defaultdict(lambda: {'faturas':0,'fat':0.0}))
 for inv in invoices_hist:
@@ -1702,7 +1721,10 @@ if hotmart_hist:
           f"fat=R${sum(h['fat'] for h in hotmart_hist):.2f}")
 
 # Garantir que TODOS os dias com qualquer dado (vendas OU spend Meta) estejam em hist_by_date
-for _iso in meta_by_date_iso:
+# Inclui também os dias que só têm spend de campanhas sem aba DADOS (meta_raw_ads):
+# sem isso, um dia sem venda e sem spend RE/PSI/IFE (ex.: 21–22/nov, BF26 rodando)
+# sumia do daily[] e o spend dessas campanhas no camps_dia ficava subcontado.
+for _iso in set(meta_by_date_iso) | {r['date'] for r in meta_raw_ads}:
     _dt_iso = parse_dt(_iso)
     if _dt_iso and (_dt_iso.year != PERIOD_YEAR or _dt_iso.month != PERIOD_MONTH):
         _ = hist_by_date[_iso]  # cria entrada vazia se não houver vendas naquele dia
