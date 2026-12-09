@@ -1,36 +1,36 @@
 {
  "period": {
   "start": "2026-12-01",
-  "end": "2026-12-08",
-  "label": "01 a 8 de dezembro de 2026",
-  "days_elapsed": 8,
+  "end": "2026-12-09",
+  "label": "01 a 9 de dezembro de 2026",
+  "days_elapsed": 9,
   "days_month": 31
  },
- "_v": 1796748484459,
+ "_v": 1796819726833,
  "totals": {
-  "spend": 1965.9,
-  "spend_sales": 1965.9,
+  "spend": 2179.5,
+  "spend_sales": 2179.5,
   "spend_insta": 0.0,
-  "impressions": 95673,
-  "impressions_sales": 95673,
-  "fat": 11773.68,
-  "total": 12215.77,
-  "nh": 10946.48,
-  "hubla_fee": 1269.29,
-  "faturas": 35,
-  "units": 39,
-  "abandoned": 8,
-  "checkouts": 43,
-  "ob_count": 4,
-  "ob_val": 196.0,
-  "fat_with_ob": 4,
-  "cpa": 56.17,
-  "roas": 5.99,
-  "roas_sales": 5.99,
-  "lucro": 8980.58,
-  "roi": 456.82,
-  "ticket": 336.39,
-  "conv_checkout": 81.4
+  "impressions": 109820,
+  "impressions_sales": 109820,
+  "fat": 13616.38,
+  "total": 14058.47,
+  "nh": 12670.59,
+  "hubla_fee": 1387.88,
+  "faturas": 42,
+  "units": 52,
+  "abandoned": 16,
+  "checkouts": 58,
+  "ob_count": 10,
+  "ob_val": 784.0,
+  "fat_with_ob": 7,
+  "cpa": 51.89,
+  "roas": 6.25,
+  "roas_sales": 6.25,
+  "lucro": 10491.09,
+  "roi": 481.35,
+  "ticket": 324.2,
+  "conv_checkout": 72.41
  },
  "daily": [
   {
@@ -43419,7 +43419,7 @@
      "units": 1
     },
     {
-     "name": "Curso Psi 0-8",
+     "name": "Curso Psi: 0-8",
      "fat": 217.84,
      "faturas": 1,
      "units": 1
@@ -43445,7 +43445,7 @@
      "units": 1
     },
     {
-     "name": "Curso Psi 0-8",
+     "name": "Curso Psi: 0-8",
      "fat": 217.84,
      "faturas": 1,
      "units": 1
@@ -49461,15 +49461,9 @@
     },
     {
      "name": "O Mapa da Avaliação - Autismo",
-     "fat": 206.0,
-     "faturas": 1,
-     "units": 2
-    },
-    {
-     "name": "O Mapa da Avaliação: Autismo",
-     "fat": 197.0,
-     "faturas": 1,
-     "units": 1
+     "fat": 403.0,
+     "faturas": 2,
+     "units": 3
     },
     {
      "name": "Recursos Exclusivos Divertidamente 2",
@@ -49487,15 +49481,9 @@
     },
     {
      "name": "O Mapa da Avaliação - Autismo",
-     "fat": 294.0,
-     "faturas": 2,
-     "units": 2
-    },
-    {
-     "name": "O Mapa da Avaliação: Autismo",
-     "fat": 197.0,
-     "faturas": 1,
-     "units": 1
+     "fat": 491.0,
+     "faturas": 3,
+     "units": 3
     },
     {
      "name": "Recursos Exclusivos Divertidamente 2",
@@ -58863,7 +58851,7 @@
      "units": 1
     },
     {
-     "name": "Curso Psi 0-8",
+     "name": "Curso Psi: 0-8",
      "fat": 314.88,
      "faturas": 1,
      "units": 1
@@ -58895,7 +58883,7 @@
      "units": 1
     },
     {
-     "name": "Curso Psi 0-8",
+     "name": "Curso Psi: 0-8",
      "fat": 314.88,
      "faturas": 1,
      "units": 1
@@ -101043,8 +101031,8 @@
    "units": 7,
    "fat": 3412.62,
    "nh": 3220.09,
-   "abandoned": 0,
-   "checkouts": 7,
+   "abandoned": 4,
+   "checkouts": 11,
    "abandoned_re": 0,
    "abandoned_psi": 0,
    "abandoned_ife": 0,
@@ -101641,8 +101629,8 @@
    "units": 8,
    "fat": 2378.64,
    "nh": 2162.35,
-   "abandoned": 3,
-   "checkouts": 10,
+   "abandoned": 4,
+   "checkouts": 11,
    "abandoned_re": 3,
    "abandoned_psi": 0,
    "abandoned_ife": 0,
@@ -101940,8 +101928,8 @@
    "units": 5,
    "fat": 1097.0,
    "nh": 1051.83,
-   "abandoned": 1,
-   "checkouts": 5,
+   "abandoned": 2,
+   "checkouts": 6,
    "abandoned_re": 1,
    "abandoned_psi": 0,
    "abandoned_ife": 0,
@@ -102268,14 +102256,20 @@
    "prods_dia": [
     {
      "name": "Regulando as Emoções",
-     "fat": 1088.0,
-     "faturas": 7,
-     "units": 8
+     "fat": 882.0,
+     "faturas": 6,
+     "units": 6
     },
     {
      "name": "Formação Primeira Infância - Turma 10",
      "fat": 599.4,
      "faturas": 2,
+     "units": 2
+    },
+    {
+     "name": "O Mapa da Avaliação - Autismo",
+     "fat": 206.0,
+     "faturas": 1,
      "units": 2
     }
    ],
@@ -102497,7 +102491,7 @@
     {
      "name": "O Mapa da Avaliação - Autismo",
      "count": 1,
-     "val": 59.0
+     "val": 0.0
     }
    ],
    "ob_detail_psi": [],
@@ -102517,9 +102511,9 @@
   {
    "day": 7,
    "date": "2026-12-07",
-   "spend": 245.31,
-   "spend_sales": 245.31,
-   "impressions": 14298,
+   "spend": 245.33,
+   "spend_sales": 245.33,
+   "impressions": 14301,
    "faturas": 2,
    "units": 2,
    "fat": 446.7,
@@ -102532,7 +102526,7 @@
    "fat_re": 147.0,
    "fat_psi": 0.0,
    "fat_ife": 0.0,
-   "spend_re": 245.31,
+   "spend_re": 245.33,
    "spend_psi": 0.0,
    "faturas_re": 1,
    "faturas_psi": 0,
@@ -102612,9 +102606,9 @@
     },
     {
      "name": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
-     "spend": 87.78,
-     "impressions": 5790,
-     "reach": 4632,
+     "spend": 87.8,
+     "impressions": 5793,
+     "reach": 4634,
      "fat": 0.0,
      "faturas": 0.0
     },
@@ -102629,7 +102623,7 @@
    ],
    "funnel_clicks_re": 89,
    "funnel_lpv_re": 71,
-   "funnel_imp_re": 14298,
+   "funnel_imp_re": 14301,
    "funnel_clicks_psi": 0,
    "funnel_lpv_psi": 0,
    "funnel_imp_psi": 0,
@@ -102753,27 +102747,27 @@
   {
    "day": 8,
    "date": "2026-12-08",
-   "spend": 95.95,
-   "spend_sales": 95.95,
-   "impressions": 4968,
-   "faturas": 1,
-   "units": 2,
-   "fat": 186.0,
-   "nh": 175.32,
-   "abandoned": 0,
-   "checkouts": 1,
-   "abandoned_re": 0,
+   "spend": 241.81,
+   "spend_sales": 241.81,
+   "impressions": 15919,
+   "faturas": 6,
+   "units": 11,
+   "fat": 1484.0,
+   "nh": 1389.61,
+   "abandoned": 1,
+   "checkouts": 7,
+   "abandoned_re": 1,
    "abandoned_psi": 0,
    "abandoned_ife": 0,
-   "fat_re": 186.0,
-   "fat_psi": 0.0,
+   "fat_re": 823.0,
+   "fat_psi": 297.0,
    "fat_ife": 0.0,
-   "spend_re": 95.95,
+   "spend_re": 241.81,
    "spend_psi": 0.0,
-   "faturas_re": 1,
-   "faturas_psi": 0,
-   "units_re": 2,
-   "units_psi": 0,
+   "faturas_re": 4,
+   "faturas_psi": 1,
+   "units_re": 9,
+   "units_psi": 1,
    "spend_ife": 0.0,
    "faturas_ife": 0,
    "units_ife": 0,
@@ -102803,6 +102797,24 @@
    "prods_dia": [
     {
      "name": "Regulando as Emoções",
+     "fat": 637.0,
+     "faturas": 3,
+     "units": 7
+    },
+    {
+     "name": "Formação Primeira Infância - Turma 10",
+     "fat": 364.0,
+     "faturas": 1,
+     "units": 1
+    },
+    {
+     "name": "Curso Psi: 0-8",
+     "fat": 297.0,
+     "faturas": 1,
+     "units": 1
+    },
+    {
+     "name": "Recursos Exclusivos Divertidamente 2",
      "fat": 186.0,
      "faturas": 1,
      "units": 2
@@ -102811,7 +102823,368 @@
    "prods_dia_all": [
     {
      "name": "Regulando as Emoções",
+     "fat": 412.0,
+     "faturas": 4,
+     "units": 4
+    },
+    {
+     "name": "Formação Primeira Infância - Turma 10",
+     "fat": 364.0,
+     "faturas": 1,
+     "units": 1
+    },
+    {
+     "name": "Curso Psi: 0-8",
+     "fat": 297.0,
+     "faturas": 1,
+     "units": 1
+    },
+    {
+     "name": "O Mapa da Avaliação - Autismo",
+     "fat": 294.0,
+     "faturas": 2,
+     "units": 2
+    },
+    {
+     "name": "Recursos Exclusivos Divertidamente 2",
+     "fat": 117.0,
+     "faturas": 3,
+     "units": 3
+    }
+   ],
+   "prods_dia_re": [
+    {
+     "name": "Regulando as Emoções",
+     "fat": 412.0,
+     "faturas": 4,
+     "units": 4
+    },
+    {
+     "name": "O Mapa da Avaliação - Autismo",
+     "fat": 294.0,
+     "faturas": 2,
+     "units": 2
+    },
+    {
+     "name": "Recursos Exclusivos Divertidamente 2",
+     "fat": 117.0,
+     "faturas": 3,
+     "units": 3
+    }
+   ],
+   "prods_dia_psi": [
+    {
+     "name": "Curso Psi: 0-8",
+     "fat": 297.0,
+     "faturas": 1,
+     "units": 1
+    }
+   ],
+   "camps_dia": [
+    {
+     "name": "[RE] [Compra] [Quente] - ABO",
+     "spend": 17.65,
+     "impressions": 1383,
+     "reach": 1064,
+     "fat": 490.0,
+     "faturas": 2.0
+    },
+    {
+     "name": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
+     "spend": 140.78,
+     "impressions": 10009,
+     "reach": 8007,
+     "fat": 0.0,
+     "faturas": 0.0
+    },
+    {
+     "name": "[RE] [Compra] [Frio] [Melhores Criativos & Públicos] - ABO",
+     "spend": 46.65,
+     "impressions": 2100,
+     "reach": 1615,
+     "fat": 0.0,
+     "faturas": 0.0
+    },
+    {
+     "name": "[RE] [Compra] [Frio] [Melhores Estáticos] [ADV+] - CBO",
+     "spend": 36.73,
+     "impressions": 2427,
+     "reach": 1867,
+     "fat": 0.0,
+     "faturas": 0.0
+    }
+   ],
+   "funnel_clicks_re": 80,
+   "funnel_lpv_re": 58,
+   "funnel_imp_re": 15919,
+   "funnel_clicks_psi": 0,
+   "funnel_lpv_psi": 0,
+   "funnel_imp_psi": 0,
+   "origins": [
+    {
+     "name": "Sem origem",
+     "fat": 847.0,
+     "faturas": 3
+    },
+    {
+     "name": "Facebook Ads",
+     "fat": 637.0,
+     "faturas": 3
+    }
+   ],
+   "fb_split": {
+    "frio": {
      "fat": 147.0,
+     "faturas": 1
+    },
+    "quente": {
+     "fat": 490.0,
+     "faturas": 2
+    },
+    "outros": {
+     "fat": 0.0,
+     "faturas": 0
+    }
+   },
+   "regioes": [
+    {
+     "name": "Sudeste",
+     "fat": 661.0,
+     "faturas": 2
+    },
+    {
+     "name": "Não informado",
+     "fat": 823.0,
+     "faturas": 4
+    }
+   ],
+   "pay_dist": [
+    {
+     "method": "Cartão de Crédito",
+     "count": 3
+    },
+    {
+     "method": "PIX",
+     "count": 2
+    },
+    {
+     "method": "Apple Pay",
+     "count": 1
+    }
+   ],
+   "parc_dist": [
+    {
+     "n": 1,
+     "count": 2
+    },
+    {
+     "n": 2,
+     "count": 1
+    }
+   ],
+   "origins_re": [
+    {
+     "name": "Sem origem",
+     "fat": 186.0,
+     "faturas": 1
+    },
+    {
+     "name": "Facebook Ads",
+     "fat": 637.0,
+     "faturas": 3
+    }
+   ],
+   "origins_psi": [
+    {
+     "name": "Sem origem",
+     "fat": 297.0,
+     "faturas": 1
+    }
+   ],
+   "fb_split_re": {
+    "frio": {
+     "fat": 147.0,
+     "faturas": 1
+    },
+    "quente": {
+     "fat": 490.0,
+     "faturas": 2
+    },
+    "outros": {
+     "fat": 0.0,
+     "faturas": 0
+    }
+   },
+   "fb_split_psi": {
+    "frio": {
+     "fat": 0.0,
+     "faturas": 0
+    },
+    "quente": {
+     "fat": 0.0,
+     "faturas": 0
+    },
+    "outros": {
+     "fat": 0.0,
+     "faturas": 0
+    }
+   },
+   "regioes_re": [
+    {
+     "name": "Não informado",
+     "fat": 823.0,
+     "faturas": 4
+    }
+   ],
+   "regioes_psi": [
+    {
+     "name": "Sudeste",
+     "fat": 297.0,
+     "faturas": 1
+    }
+   ],
+   "pay_dist_re": [
+    {
+     "method": "Cartão de Crédito",
+     "count": 2
+    },
+    {
+     "method": "PIX",
+     "count": 1
+    },
+    {
+     "method": "Apple Pay",
+     "count": 1
+    }
+   ],
+   "pay_dist_psi": [
+    {
+     "method": "Cartão de Crédito",
+     "count": 1
+    }
+   ],
+   "parc_dist_re": [
+    {
+     "n": 1,
+     "count": 1
+    },
+    {
+     "n": 2,
+     "count": 1
+    }
+   ],
+   "parc_dist_psi": [
+    {
+     "n": 1,
+     "count": 1
+    }
+   ],
+   "ob_detail_re": [
+    {
+     "name": "Recursos Exclusivos Divertidamente 2",
+     "count": 3,
+     "val": 196.0
+    },
+    {
+     "name": "O Mapa da Avaliação - Autismo",
+     "count": 2,
+     "val": 196.0
+    }
+   ],
+   "ob_detail_psi": [],
+   "mes_corrente": true,
+   "fat_pago_re": 637.0,
+   "faturas_pago_re": 3,
+   "abandoned_pago_re": 0,
+   "fat_pago_psi": 0.0,
+   "faturas_pago_psi": 0,
+   "abandoned_pago_psi": 0,
+   "fat_pago_ife": 0.0,
+   "faturas_pago_ife": 0,
+   "abandoned_pago_ife": 0,
+   "month": 12,
+   "year": 2026
+  },
+  {
+   "day": 9,
+   "date": "2026-12-09",
+   "spend": 67.72,
+   "spend_sales": 67.72,
+   "impressions": 3193,
+   "faturas": 2,
+   "units": 4,
+   "fat": 544.7,
+   "nh": 509.82,
+   "abandoned": 1,
+   "checkouts": 3,
+   "abandoned_re": 1,
+   "abandoned_psi": 0,
+   "abandoned_ife": 0,
+   "fat_re": 245.0,
+   "fat_psi": 0.0,
+   "fat_ife": 0.0,
+   "spend_re": 67.72,
+   "spend_psi": 0.0,
+   "faturas_re": 1,
+   "faturas_psi": 0,
+   "units_re": 3,
+   "units_psi": 0,
+   "spend_ife": 0.0,
+   "faturas_ife": 0,
+   "units_ife": 0,
+   "prods_dia_ife": [],
+   "funnel_clicks_ife": 0,
+   "funnel_lpv_ife": 0,
+   "funnel_imp_ife": 0,
+   "origins_ife": [],
+   "fb_split_ife": {
+    "frio": {
+     "fat": 0.0,
+     "faturas": 0
+    },
+    "quente": {
+     "fat": 0.0,
+     "faturas": 0
+    },
+    "outros": {
+     "fat": 0.0,
+     "faturas": 0
+    }
+   },
+   "regioes_ife": [],
+   "pay_dist_ife": [],
+   "parc_dist_ife": [],
+   "ob_detail_ife": [],
+   "prods_dia": [
+    {
+     "name": "Formação Primeira Infância - Turma 10",
+     "fat": 299.7,
+     "faturas": 1,
+     "units": 1
+    },
+    {
+     "name": "Regulando as Emoções",
+     "fat": 245.0,
+     "faturas": 1,
+     "units": 3
+    }
+   ],
+   "prods_dia_all": [
+    {
+     "name": "Formação Primeira Infância - Turma 10",
+     "fat": 299.7,
+     "faturas": 1,
+     "units": 1
+    },
+    {
+     "name": "O Mapa da Avaliação - Autismo",
+     "fat": 147.0,
+     "faturas": 1,
+     "units": 1
+    },
+    {
+     "name": "Regulando as Emoções",
+     "fat": 59.0,
      "faturas": 1,
      "units": 1
     },
@@ -102824,8 +103197,14 @@
    ],
    "prods_dia_re": [
     {
-     "name": "Regulando as Emoções",
+     "name": "O Mapa da Avaliação - Autismo",
      "fat": 147.0,
+     "faturas": 1,
+     "units": 1
+    },
+    {
+     "name": "Regulando as Emoções",
+     "fat": 59.0,
      "faturas": 1,
      "units": 1
     },
@@ -102840,46 +103219,51 @@
    "camps_dia": [
     {
      "name": "[RE] [Compra] [Quente] - ABO",
-     "spend": 2.83,
-     "impressions": 264,
-     "reach": 203,
+     "spend": 7.72,
+     "impressions": 404,
+     "reach": 311,
      "fat": 0.0,
      "faturas": 0.0
     },
     {
      "name": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
-     "spend": 46.53,
-     "impressions": 2614,
-     "reach": 2091,
+     "spend": 29.2,
+     "impressions": 1291,
+     "reach": 1033,
      "fat": 0.0,
      "faturas": 0.0
     },
     {
-     "name": "[RE] [Compra] [Frio] [Melhores Criativos & Públicos] - ABO",
-     "spend": 46.59,
-     "impressions": 2090,
-     "reach": 1608,
+     "name": "[RE] [Compra] [Frio] [Melhores Estáticos] [ADV+] - CBO",
+     "spend": 30.8,
+     "impressions": 1498,
+     "reach": 1152,
      "fat": 0.0,
      "faturas": 0.0
     }
    ],
-   "funnel_clicks_re": 25,
-   "funnel_lpv_re": 20,
-   "funnel_imp_re": 4968,
+   "funnel_clicks_re": 21,
+   "funnel_lpv_re": 15,
+   "funnel_imp_re": 3193,
    "funnel_clicks_psi": 0,
    "funnel_lpv_psi": 0,
    "funnel_imp_psi": 0,
    "origins": [
     {
+     "name": "Facebook Ads",
+     "fat": 245.0,
+     "faturas": 1
+    },
+    {
      "name": "Sem origem",
-     "fat": 186.0,
+     "fat": 299.7,
      "faturas": 1
     }
    ],
    "fb_split": {
     "frio": {
-     "fat": 0.0,
-     "faturas": 0
+     "fat": 245.0,
+     "faturas": 1
     },
     "quente": {
      "fat": 0.0,
@@ -102893,11 +103277,15 @@
    "regioes": [
     {
      "name": "Não informado",
-     "fat": 186.0,
-     "faturas": 1
+     "fat": 544.7,
+     "faturas": 2
     }
    ],
    "pay_dist": [
+    {
+     "method": "Google Pay",
+     "count": 1
+    },
     {
      "method": "Cartão de Crédito",
      "count": 1
@@ -102905,22 +103293,22 @@
    ],
    "parc_dist": [
     {
-     "n": 2,
+     "n": 1,
      "count": 1
     }
    ],
    "origins_re": [
     {
-     "name": "Sem origem",
-     "fat": 186.0,
+     "name": "Facebook Ads",
+     "fat": 245.0,
      "faturas": 1
     }
    ],
    "origins_psi": [],
    "fb_split_re": {
     "frio": {
-     "fat": 0.0,
-     "faturas": 0
+     "fat": 245.0,
+     "faturas": 1
     },
     "quente": {
      "fat": 0.0,
@@ -102948,37 +103336,37 @@
    "regioes_re": [
     {
      "name": "Não informado",
-     "fat": 186.0,
+     "fat": 245.0,
      "faturas": 1
     }
    ],
    "regioes_psi": [],
    "pay_dist_re": [
     {
-     "method": "Cartão de Crédito",
+     "method": "Google Pay",
      "count": 1
     }
    ],
    "pay_dist_psi": [],
-   "parc_dist_re": [
-    {
-     "n": 2,
-     "count": 1
-    }
-   ],
+   "parc_dist_re": [],
    "parc_dist_psi": [],
    "ob_detail_re": [
     {
+     "name": "O Mapa da Avaliação - Autismo",
+     "count": 1,
+     "val": 98.0
+    },
+    {
      "name": "Recursos Exclusivos Divertidamente 2",
      "count": 1,
-     "val": 39.0
+     "val": 98.0
     }
    ],
    "ob_detail_psi": [],
    "mes_corrente": true,
-   "fat_pago_re": 0.0,
-   "faturas_pago_re": 0,
-   "abandoned_pago_re": 0,
+   "fat_pago_re": 245.0,
+   "faturas_pago_re": 1,
+   "abandoned_pago_re": 1,
    "fat_pago_psi": 0.0,
    "faturas_pago_psi": 0,
    "abandoned_pago_psi": 0,
@@ -102995,18 +103383,18 @@
    "label": "01–07 dez",
    "d0": 1,
    "d1": 7,
-   "spend": 1869.95,
-   "spend_sales": 1869.95,
+   "spend": 1869.97,
+   "spend_sales": 1869.97,
    "fat": 11587.68,
    "units": 37,
    "faturas": 34,
    "nh": 10771.16,
-   "abandoned": 8,
-   "checkouts": 42,
+   "abandoned": 14,
+   "checkouts": 48,
    "cpa": 55.0,
    "roas": 6.2,
-   "lucro": 8901.21,
-   "conv_checkout": 80.95,
+   "lucro": 8901.19,
+   "conv_checkout": 70.83,
    "fat_re": 2068.0,
    "fat_psi": 0.0,
    "fat_ife": 0.0,
@@ -103017,20 +103405,20 @@
    "label": "08–14 dez",
    "d0": 8,
    "d1": 14,
-   "spend": 95.95,
-   "spend_sales": 95.95,
-   "fat": 186.0,
-   "units": 2,
-   "faturas": 1,
-   "nh": 175.32,
-   "abandoned": 0,
-   "checkouts": 1,
-   "cpa": 95.95,
-   "roas": 1.94,
-   "lucro": 79.37,
-   "conv_checkout": 100.0,
-   "fat_re": 186.0,
-   "fat_psi": 0.0,
+   "spend": 309.53,
+   "spend_sales": 309.53,
+   "fat": 2028.7,
+   "units": 15,
+   "faturas": 8,
+   "nh": 1899.43,
+   "abandoned": 2,
+   "checkouts": 10,
+   "cpa": 38.69,
+   "roas": 6.55,
+   "lucro": 1589.9,
+   "conv_checkout": 80.0,
+   "fat_re": 1068.0,
+   "fat_psi": 297.0,
    "fat_ife": 0.0,
    "has_data": true
   },
@@ -103104,43 +103492,43 @@
  "products_paid": {
   "RE": {
    "code": "RE",
-   "spend": 1965.9,
-   "impressions": 95673,
-   "reach": 74824,
-   "faturas": 14,
-   "units": 18,
-   "fat": 2254.0,
-   "nh": 2122.13,
-   "total": 2254.0,
-   "ob": 4,
-   "cpa": 140.42,
-   "roas": 1.15,
-   "roas_nh": 1.08,
-   "lucro": 156.23,
-   "roi": 7.95,
-   "ticket": 161.0,
-   "cpm": 20.55,
-   "abandoned": 8,
-   "checkouts": 22,
-   "compras": 14,
-   "funnel_clicks": 598,
-   "funnel_lpv": 499,
-   "funnel_ctr": 0.63,
-   "funnel_cpc": 3.29,
+   "spend": 2179.5,
+   "impressions": 109820,
+   "reach": 85973,
+   "faturas": 18,
+   "units": 28,
+   "fat": 3136.0,
+   "nh": 2945.75,
+   "total": 3136.0,
+   "ob": 7,
+   "cpa": 121.08,
+   "roas": 1.44,
+   "roas_nh": 1.35,
+   "lucro": 766.25,
+   "roi": 35.16,
+   "ticket": 174.22,
+   "cpm": 19.85,
+   "abandoned": 10,
+   "checkouts": 28,
+   "compras": 18,
+   "funnel_clicks": 674,
+   "funnel_lpv": 552,
+   "funnel_ctr": 0.61,
+   "funnel_cpc": 3.23,
    "funnel_source": "planilha",
-   "conv_checkout": 63.64,
+   "conv_checkout": 64.29,
    "weeks": [
     {
      "id": "S1",
      "label": "01–07 dez",
      "d0": 1,
      "d1": 7,
-     "spend": 1869.95,
+     "spend": 1869.97,
      "fat": 2068.0,
      "faturas": 13,
-     "nh": 1947.01,
-     "lucro": 77.06,
-     "impressions": 90705,
+     "nh": 1942.54,
+     "lucro": 72.57,
+     "impressions": 90708,
      "has_data": true
     },
     {
@@ -103148,12 +103536,12 @@
      "label": "08–14 dez",
      "d0": 8,
      "d1": 14,
-     "spend": 95.95,
-     "fat": 186.0,
-     "faturas": 1,
-     "nh": 175.12,
-     "lucro": 79.17,
-     "impressions": 4968,
+     "spend": 309.53,
+     "fat": 1068.0,
+     "faturas": 5,
+     "nh": 1003.21,
+     "lucro": 693.68,
+     "impressions": 19112,
      "has_data": true
     },
     {
@@ -103228,29 +103616,34 @@
     {
      "method": "PIX",
      "count": 6,
-     "pct": 42.86
+     "pct": 37.5
     },
     {
      "method": "Cartão de Crédito",
      "count": 6,
-     "pct": 42.86
+     "pct": 37.5
     },
     {
      "method": "Apple Pay",
-     "count": 2,
-     "pct": 14.29
+     "count": 3,
+     "pct": 18.75
+    },
+    {
+     "method": "Google Pay",
+     "count": 1,
+     "pct": 6.25
     }
    ],
    "parc_dist": [
     {
      "n": 1,
-     "count": 1,
-     "pct": 16.67
+     "count": 2,
+     "pct": 33.33
     },
     {
      "n": 2,
-     "count": 2,
-     "pct": 33.33
+     "count": 1,
+     "pct": 16.67
     },
     {
      "n": 3,
@@ -103263,17 +103656,17 @@
      "pct": 33.33
     }
    ],
-   "ob_val": 196.0,
+   "ob_val": 686.0,
    "ob_detail": [
     {
      "name": "O Mapa da Avaliação - Autismo",
-     "count": 2,
-     "val": 118.0
+     "count": 5,
+     "val": 353.0
     },
     {
      "name": "Recursos Exclusivos Divertidamente 2",
-     "count": 2,
-     "val": 78.0
+     "count": 5,
+     "val": 333.0
     }
    ]
   },
@@ -103282,28 +103675,28 @@
    "spend": 0.0,
    "impressions": 0,
    "reach": 0,
-   "faturas": 0,
-   "units": 0,
-   "fat": 0.0,
-   "nh": 0.0,
-   "total": 0.0,
+   "faturas": 1,
+   "units": 1,
+   "fat": 297.0,
+   "nh": 278.2,
+   "total": 297.0,
    "ob": 0,
-   "cpa": 0,
+   "cpa": 0.0,
    "roas": 0,
    "roas_nh": 0,
-   "lucro": 0.0,
+   "lucro": 278.2,
    "roi": 0,
-   "ticket": 0,
+   "ticket": 297.0,
    "cpm": 0.0,
    "abandoned": 0,
-   "checkouts": 0,
-   "compras": 0,
+   "checkouts": 1,
+   "compras": 1,
    "funnel_clicks": 0,
    "funnel_lpv": 0,
    "funnel_ctr": 0,
    "funnel_cpc": 0,
    "funnel_source": "planilha",
-   "conv_checkout": 0,
+   "conv_checkout": 100.0,
    "weeks": [
     {
      "id": "S1",
@@ -103324,12 +103717,12 @@
      "d0": 8,
      "d1": 14,
      "spend": 0.0,
-     "fat": 0.0,
-     "faturas": 0,
-     "nh": 0.0,
-     "lucro": 0.0,
+     "fat": 297.0,
+     "faturas": 1,
+     "nh": 278.2,
+     "lucro": 278.2,
      "impressions": 0,
-     "has_data": false
+     "has_data": true
     },
     {
      "id": "S3",
@@ -103399,8 +103792,20 @@
      "gargalo": 0.6
     }
    },
-   "pay_dist": [],
-   "parc_dist": [],
+   "pay_dist": [
+    {
+     "method": "Cartão de Crédito",
+     "count": 1,
+     "pct": 100.0
+    }
+   ],
+   "parc_dist": [
+    {
+     "n": 1,
+     "count": 1,
+     "pct": 100.0
+    }
+   ],
    "ob_val": 0.0,
    "ob_detail": []
   },
@@ -103541,25 +103946,26 @@
    "creat": "Vídeos",
    "obj": "sales",
    "status": "ACTIVE",
-   "spend": 816.03,
-   "impressions": 39975,
-   "reach": 31979,
-   "cpm": 20.41,
+   "spend": 939.5,
+   "impressions": 48664,
+   "reach": 38930,
+   "cpm": 19.31,
    "freq": 1.25,
    "days": [
     4,
     5,
     6,
     7,
-    8
+    8,
+    9
    ],
    "faturas": 3.0,
    "units": 3.0,
    "fat": 441.0,
    "nh": 409.32,
-   "cpa": 272.01,
-   "roas": 0.54,
-   "lucro": -406.71,
+   "cpa": 313.17,
+   "roas": 0.47,
+   "lucro": -530.18,
    "daily": [
     {
      "day": 4,
@@ -103581,15 +103987,21 @@
     },
     {
      "day": 7,
-     "spend": 87.78,
-     "impressions": 5790,
+     "spend": 87.8,
+     "impressions": 5793,
      "cpm": 15.16
     },
     {
      "day": 8,
-     "spend": 46.53,
-     "impressions": 2614,
-     "cpm": 17.8
+     "spend": 140.78,
+     "impressions": 10009,
+     "cpm": 14.07
+    },
+    {
+     "day": 9,
+     "spend": 29.2,
+     "impressions": 1291,
+     "cpm": 22.62
     }
    ]
   },
@@ -103601,25 +104013,26 @@
    "creat": "Misto",
    "obj": "sales",
    "status": "ACTIVE",
-   "spend": 501.79,
-   "impressions": 28668,
-   "reach": 22052,
-   "cpm": 17.5,
+   "spend": 524.33,
+   "impressions": 30191,
+   "reach": 23224,
+   "cpm": 17.37,
    "freq": 1.3,
    "days": [
     4,
     5,
     6,
     7,
-    8
+    8,
+    9
    ],
-   "faturas": 3.0,
-   "units": 3.0,
-   "fat": 480.0,
-   "nh": 456.9,
-   "cpa": 167.26,
-   "roas": 0.96,
-   "lucro": -44.89,
+   "faturas": 5.0,
+   "units": 5.0,
+   "fat": 970.0,
+   "nh": 915.02,
+   "cpa": 104.87,
+   "roas": 1.85,
+   "lucro": 390.69,
    "daily": [
     {
      "day": 4,
@@ -103647,9 +104060,15 @@
     },
     {
      "day": 8,
-     "spend": 2.83,
-     "impressions": 264,
-     "cpm": 10.72
+     "spend": 17.65,
+     "impressions": 1383,
+     "cpm": 12.76
+    },
+    {
+     "day": 9,
+     "spend": 7.72,
+     "impressions": 404,
+     "cpm": 19.11
     }
    ]
   },
@@ -103661,10 +104080,10 @@
    "creat": "Misto",
    "obj": "sales",
    "status": "ACTIVE",
-   "spend": 648.08,
-   "impressions": 27030,
-   "reach": 20793,
-   "cpm": 23.98,
+   "spend": 648.14,
+   "impressions": 27040,
+   "reach": 20800,
+   "cpm": 23.97,
    "freq": 1.3,
    "days": [
     4,
@@ -103677,9 +104096,9 @@
    "units": 3.0,
    "fat": 500.0,
    "nh": 476.93,
-   "cpa": 216.03,
+   "cpa": 216.05,
    "roas": 0.77,
-   "lucro": -171.15,
+   "lucro": -171.21,
    "daily": [
     {
      "day": 4,
@@ -103707,9 +104126,9 @@
     },
     {
      "day": 8,
-     "spend": 46.59,
-     "impressions": 2090,
-     "cpm": 22.29
+     "spend": 46.65,
+     "impressions": 2100,
+     "cpm": 22.21
     }
    ]
   },
@@ -104517,19 +104936,19 @@
   {
    "campaign": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
    "name": "[RE] AD-V: 14A",
-   "spend": 7483.0,
-   "impressions": 397817,
-   "reach": 335794,
-   "freq": 1.18,
-   "cpm": 18.81,
-   "clicks": 5695,
-   "ctr": 1.43,
-   "cpc": 1.31,
+   "spend": 7539.28,
+   "impressions": 401986,
+   "reach": 338861,
+   "freq": 1.19,
+   "cpm": 18.75,
+   "clicks": 5726,
+   "ctr": 1.42,
+   "cpc": 1.32,
    "lpv": 0,
    "lpv_rate": 0.0,
    "fat": 10436.0,
    "faturas": 63,
-   "roas": 1.39,
+   "roas": 1.38,
    "merged": true,
    "copies_count": 1,
    "daily": [
@@ -105283,8 +105702,8 @@
     },
     {
      "date": "2026-12-07",
-     "spend": 29.11,
-     "impressions": 1797,
+     "spend": 29.13,
+     "impressions": 1798,
      "clicks": 17,
      "lpv": 0,
      "reach": 1333,
@@ -105294,12 +105713,23 @@
     },
     {
      "date": "2026-12-08",
-     "spend": 6.06,
-     "impressions": 347,
-     "clicks": 1,
+     "spend": 41.92,
+     "impressions": 3305,
+     "clicks": 20,
      "lpv": 0,
-     "reach": 264,
-     "cpm": 17.47,
+     "reach": 2332,
+     "cpm": 12.68,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-09",
+     "spend": 20.4,
+     "impressions": 1210,
+     "clicks": 12,
+     "lpv": 0,
+     "reach": 999,
+     "cpm": 16.85,
      "fat": 0.0,
      "faturas": 0
     }
@@ -105868,19 +106298,19 @@
   {
    "campaign": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
    "name": "[RE] AD-V: 16",
-   "spend": 4712.83,
-   "impressions": 201254,
-   "reach": 157599,
+   "spend": 4792.14,
+   "impressions": 206416,
+   "reach": 160921,
    "freq": 1.28,
-   "cpm": 23.42,
-   "clicks": 2284,
-   "ctr": 1.13,
+   "cpm": 23.22,
+   "clicks": 2321,
+   "ctr": 1.12,
    "cpc": 2.06,
    "lpv": 0,
    "lpv_rate": 0.0,
    "fat": 8564.0,
    "faturas": 50,
-   "roas": 1.82,
+   "roas": 1.79,
    "merged": true,
    "copies_count": 1,
    "daily": [
@@ -106627,19 +107057,30 @@
      "impressions": 1739,
      "clicks": 14,
      "lpv": 0,
-     "reach": 1197,
+     "reach": 1199,
      "cpm": 17.45,
      "fat": 0.0,
      "faturas": 0
     },
     {
      "date": "2026-12-08",
-     "spend": 2.88,
-     "impressions": 113,
-     "clicks": 1,
+     "spend": 60.01,
+     "impressions": 4447,
+     "clicks": 29,
      "lpv": 0,
-     "reach": 107,
-     "cpm": 25.49,
+     "reach": 2773,
+     "cpm": 13.5,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-09",
+     "spend": 22.18,
+     "impressions": 828,
+     "clicks": 9,
+     "lpv": 0,
+     "reach": 654,
+     "cpm": 26.78,
      "fat": 0.0,
      "faturas": 0
     }
@@ -109603,12 +110044,12 @@
   {
    "campaign": "[INSTA] [Seguidores] [Frio] - ABO",
    "name": "[INSTA] AD-C: Zootopia",
-   "spend": 3648.77,
-   "impressions": 562563,
-   "reach": 533264,
+   "spend": 3681.9,
+   "impressions": 567185,
+   "reach": 537727,
    "freq": 1.05,
    "cpm": 6.49,
-   "clicks": 18993,
+   "clicks": 19169,
    "ctr": 3.38,
    "cpc": 0.19,
    "lpv": 0,
@@ -110919,12 +111360,23 @@
     },
     {
      "date": "2026-12-08",
-     "spend": 8.43,
-     "impressions": 1041,
-     "clicks": 61,
+     "spend": 31.51,
+     "impressions": 4308,
+     "clicks": 180,
      "lpv": 0,
-     "reach": 974,
-     "cpm": 8.1,
+     "reach": 4162,
+     "cpm": 7.31,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-09",
+     "spend": 10.05,
+     "impressions": 1355,
+     "clicks": 57,
+     "lpv": 0,
+     "reach": 1275,
+     "cpm": 7.42,
      "fat": 0.0,
      "faturas": 0
     }
@@ -116962,14 +117414,14 @@
   {
    "campaign": "[RE] [Compra] [Quente] - ABO",
    "name": "[RE] AD-V: 14A",
-   "spend": 1908.64,
-   "impressions": 125708,
-   "reach": 91316,
+   "spend": 1910.13,
+   "impressions": 125892,
+   "reach": 91474,
    "freq": 1.38,
-   "cpm": 15.18,
-   "clicks": 1139,
+   "cpm": 15.17,
+   "clicks": 1141,
    "ctr": 0.91,
-   "cpc": 1.68,
+   "cpc": 1.67,
    "lpv": 0,
    "lpv_rate": 0.0,
    "fat": 3566.0,
@@ -117585,12 +118037,23 @@
     },
     {
      "date": "2026-12-08",
-     "spend": 1.44,
-     "impressions": 206,
+     "spend": 2.86,
+     "impressions": 382,
+     "clicks": 2,
+     "lpv": 0,
+     "reach": 291,
+     "cpm": 7.49,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-09",
+     "spend": 0.07,
+     "impressions": 8,
      "clicks": 0,
      "lpv": 0,
-     "reach": 140,
-     "cpm": 6.99,
+     "reach": 7,
+     "cpm": 8.75,
      "fat": 0.0,
      "faturas": 0
     }
@@ -118915,9 +119378,9 @@
   {
    "campaign": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
    "name": "[RE] AD-V: 14B",
-   "spend": 1635.61,
-   "impressions": 75180,
-   "reach": 53124,
+   "spend": 1635.78,
+   "impressions": 75189,
+   "reach": 53132,
    "freq": 1.42,
    "cpm": 21.76,
    "clicks": 680,
@@ -119649,22 +120112,22 @@
     {
      "date": "2026-12-07",
      "spend": 28.32,
-     "impressions": 2255,
+     "impressions": 2256,
      "clicks": 17,
      "lpv": 0,
      "reach": 1136,
-     "cpm": 12.56,
+     "cpm": 12.55,
      "fat": 0.0,
      "faturas": 0
     },
     {
      "date": "2026-12-08",
-     "spend": 38.7,
-     "impressions": 2255,
+     "spend": 38.87,
+     "impressions": 2263,
      "clicks": 14,
      "lpv": 0,
-     "reach": 1424,
-     "cpm": 17.16,
+     "reach": 1432,
+     "cpm": 17.18,
      "fat": 0.0,
      "faturas": 0
     }
@@ -119771,9 +120234,9 @@
   {
    "campaign": "[RE] [Compra] [Frio] [Melhores Criativos & Públicos] - ABO",
    "name": "[RE] AD-V: 02",
-   "spend": 1405.77,
-   "impressions": 60875,
-   "reach": 56347,
+   "spend": 1405.78,
+   "impressions": 60876,
+   "reach": 56348,
    "freq": 1.08,
    "cpm": 23.09,
    "clicks": 972,
@@ -119998,12 +120461,12 @@
     },
     {
      "date": "2026-12-08",
-     "spend": 14.2,
-     "impressions": 480,
+     "spend": 14.21,
+     "impressions": 481,
      "clicks": 10,
      "lpv": 0,
-     "reach": 449,
-     "cpm": 29.58,
+     "reach": 450,
+     "cpm": 29.54,
      "fat": 0.0,
      "faturas": 0
     }
@@ -123894,9 +124357,9 @@
   {
    "campaign": "[RE] [Compra] [Frio] [Melhores Criativos & Públicos] - ABO",
    "name": "[RE] AD-E: 17",
-   "spend": 684.76,
-   "impressions": 36329,
-   "reach": 29828,
+   "spend": 684.8,
+   "impressions": 36337,
+   "reach": 29830,
    "freq": 1.22,
    "cpm": 18.85,
    "clicks": 272,
@@ -124121,12 +124584,12 @@
     },
     {
      "date": "2026-12-08",
-     "spend": 22.13,
-     "impressions": 1285,
+     "spend": 22.17,
+     "impressions": 1293,
      "clicks": 12,
      "lpv": 0,
-     "reach": 1061,
-     "cpm": 17.22,
+     "reach": 1063,
+     "cpm": 17.15,
      "fat": 0.0,
      "faturas": 0
     }
@@ -124750,19 +125213,19 @@
   {
    "campaign": "[RE] [Compra] [Quente] - ABO",
    "name": "[RE] AD-E: 17",
-   "spend": 593.71,
-   "impressions": 45145,
-   "reach": 33214,
-   "freq": 1.36,
-   "cpm": 13.15,
-   "clicks": 228,
-   "ctr": 0.51,
-   "cpc": 2.6,
+   "spend": 619.95,
+   "impressions": 46745,
+   "reach": 34240,
+   "freq": 1.37,
+   "cpm": 13.26,
+   "clicks": 253,
+   "ctr": 0.54,
+   "cpc": 2.45,
    "lpv": 0,
    "lpv_rate": 0.0,
-   "fat": 588.0,
-   "faturas": 4,
-   "roas": 0.99,
+   "fat": 1078.0,
+   "faturas": 6,
+   "roas": 1.74,
    "merged": false,
    "copies_count": 0,
    "daily": [
@@ -125043,12 +125506,23 @@
     },
     {
      "date": "2026-12-08",
-     "spend": 2.05,
-     "impressions": 130,
-     "clicks": 3,
+     "spend": 14.79,
+     "impressions": 1001,
+     "clicks": 24,
      "lpv": 0,
-     "reach": 97,
-     "cpm": 15.77,
+     "reach": 624,
+     "cpm": 14.78,
+     "fat": 490.0,
+     "faturas": 2
+    },
+    {
+     "date": "2026-12-09",
+     "spend": 13.5,
+     "impressions": 729,
+     "clicks": 4,
+     "lpv": 0,
+     "reach": 499,
+     "cpm": 18.52,
      "fat": 0.0,
      "faturas": 0
     }
@@ -134356,9 +134830,9 @@
   {
    "campaign": "[RE] [Compra] [Frio] [Melhores Criativos & Públicos] - ABO",
    "name": "[RE] AD-V: 14A",
-   "spend": 106.03,
-   "impressions": 4042,
-   "reach": 3814,
+   "spend": 106.04,
+   "impressions": 4043,
+   "reach": 3815,
    "freq": 1.06,
    "cpm": 26.23,
    "clicks": 58,
@@ -134561,12 +135035,12 @@
     },
     {
      "date": "2026-12-08",
-     "spend": 10.12,
-     "impressions": 322,
+     "spend": 10.13,
+     "impressions": 323,
      "clicks": 7,
      "lpv": 0,
-     "reach": 292,
-     "cpm": 31.43,
+     "reach": 293,
+     "cpm": 31.36,
      "fat": 0.0,
      "faturas": 0
     }
@@ -138766,7 +139240,7 @@
   "reach": 0,
   "cpm": 0.0,
   "freq": 0.0,
-  "days": 8,
+  "days": 9,
   "pct_invest": 0.0,
   "cost_per_1k_reach": 0,
   "daily": [],
@@ -138811,9 +139285,9 @@
  "origins": [
   {
    "name": "Facebook Ads",
-   "faturas": 9,
-   "fat": 1421.0,
-   "nh": 1343.15
+   "faturas": 13,
+   "fat": 2303.0,
+   "nh": 2166.77
   },
   {
    "name": "Instagram — Bio",
@@ -138859,9 +139333,9 @@
   },
   {
    "name": "Sem origem",
-   "faturas": 13,
-   "fat": 3905.06,
-   "nh": 3452.87
+   "faturas": 16,
+   "fat": 4865.76,
+   "nh": 4353.36
   }
  ],
  "products": [
@@ -138875,17 +139349,17 @@
   },
   {
    "name": "Formação Primeira Infância - Turma 10",
-   "faturas": 8,
-   "fat": 2547.44,
-   "units": 8,
+   "faturas": 10,
+   "fat": 3211.14,
+   "units": 10,
    "recorrente": false,
    "plataforma": "hubla"
   },
   {
    "name": "Regulando as Emoções",
-   "faturas": 14,
-   "fat": 2254.0,
-   "units": 18,
+   "faturas": 16,
+   "fat": 2744.0,
+   "units": 24,
    "recorrente": false,
    "plataforma": "hubla"
   },
@@ -138896,13 +139370,37 @@
    "units": 4,
    "recorrente": false,
    "plataforma": "hubla"
+  },
+  {
+   "name": "Curso Psi: 0-8",
+   "faturas": 1,
+   "fat": 297.0,
+   "units": 1,
+   "recorrente": false,
+   "plataforma": "hubla"
+  },
+  {
+   "name": "O Mapa da Avaliação - Autismo",
+   "faturas": 1,
+   "fat": 206.0,
+   "units": 2,
+   "recorrente": false,
+   "plataforma": "hubla"
+  },
+  {
+   "name": "Recursos Exclusivos Divertidamente 2",
+   "faturas": 1,
+   "fat": 186.0,
+   "units": 2,
+   "recorrente": false,
+   "plataforma": "hubla"
   }
  ],
  "regioes": [
   {
    "name": "Sudeste",
-   "faturas": 6,
-   "fat": 1973.34
+   "faturas": 8,
+   "fat": 2634.34
   },
   {
    "name": "Sul",
@@ -138926,8 +139424,8 @@
   },
   {
    "name": "Não informado",
-   "faturas": 21,
-   "fat": 6463.32
+   "faturas": 26,
+   "fat": 7645.02
   }
  ],
  "estados": [
@@ -138942,22 +139440,22 @@
    "fat": 924.4
   },
   {
+   "uf": "MG",
+   "faturas": 2,
+   "fat": 738.62
+  },
+  {
+   "uf": "RJ",
+   "faturas": 2,
+   "fat": 671.62
+  },
+  {
    "uf": "BA",
    "faturas": 1,
    "fat": 597.0
   },
   {
-   "uf": "RJ",
-   "faturas": 1,
-   "fat": 374.62
-  },
-  {
    "uf": "PE",
-   "faturas": 1,
-   "fat": 374.62
-  },
-  {
-   "uf": "MG",
    "faturas": 1,
    "fat": 374.62
   },
@@ -138990,100 +139488,124 @@
  "payment_dist": [
   {
    "method": "Cartão de Crédito",
-   "count": 19,
-   "pct": 54.29
+   "count": 22,
+   "pct": 52.38
   },
   {
    "method": "PIX",
-   "count": 9,
-   "pct": 25.71
+   "count": 11,
+   "pct": 26.19
   },
   {
    "method": "Apple Pay",
-   "count": 4,
-   "pct": 11.43
+   "count": 5,
+   "pct": 11.9
   },
   {
    "method": "Boleto",
    "count": 3,
-   "pct": 8.57
+   "pct": 7.14
+  },
+  {
+   "method": "Google Pay",
+   "count": 1,
+   "pct": 2.38
   }
  ],
  "parc_dist": [
   {
    "n": 1,
-   "count": 10,
-   "pct": 52.63
+   "count": 13,
+   "pct": 59.09
   },
   {
    "n": 2,
    "count": 2,
-   "pct": 10.53
+   "pct": 9.09
   },
   {
    "n": 3,
    "count": 2,
-   "pct": 10.53
+   "pct": 9.09
   },
   {
    "n": 5,
    "count": 1,
-   "pct": 5.26
+   "pct": 4.55
   },
   {
    "n": 6,
    "count": 1,
-   "pct": 5.26
+   "pct": 4.55
   },
   {
    "n": 12,
    "count": 3,
-   "pct": 15.79
+   "pct": 13.64
   }
  ],
  "ob_detail": [
   {
-   "name": "O Mapa da Avaliação - Autismo",
+   "name": "Regulando as Emoções",
    "count": 2,
-   "val": 118.0
+   "val": 392.0
+  },
+  {
+   "name": "O Mapa da Avaliação - Autismo",
+   "count": 4,
+   "val": 353.0
   },
   {
    "name": "Recursos Exclusivos Divertidamente 2",
-   "count": 2,
-   "val": 78.0
+   "count": 4,
+   "val": 333.0
   }
  ],
  "insights": [
   {
+   "level": "info",
+   "icon": "funnel",
+   "tag": "PORTFÓLIO",
+   "title": "RE lidera: ROAS 1.44x vs PSI 0.00x — priorizar alocação no RE",
+   "body": "Regulando as Emoções gerou R$3,136 (18 vendas, ticket R$174) vs PSI08 R$297 (1 vendas, ticket R$297). Dado o ROAS superior do RE, concentrar escala no RE enquanto testa novas campanhas PSI."
+  },
+  {
    "level": "positivo",
    "icon": "plus",
    "tag": "ORDER BUMP",
-   "title": "Order Bumps adicionam +2% ao faturamento — 4 compras complementares",
-   "body": "4 order bumps aceitos em 35 faturas (11.4% de adesão), adicionando R$196 ao faturamento."
+   "title": "Order Bumps adicionam +6% ao faturamento — 10 compras complementares",
+   "body": "10 order bumps aceitos em 42 faturas (23.8% de adesão), adicionando R$784 ao faturamento."
   },
   {
    "level": "atencao",
    "icon": "cart",
    "tag": "RECUPERAÇÃO",
-   "title": "8 carrinhos abandonados — R$2,691 em receita potencial",
-   "body": "Taxa de conversão do checkout: 81.4% (35 compras / 43 checkouts). Sequência de WhatsApp + e-mail em 1h-24h pode recuperar 15-30% dos leads."
+   "title": "16 carrinhos abandonados — R$5,187 em receita potencial",
+   "body": "Taxa de conversão do checkout: 72.4% (42 compras / 58 checkouts). Sequência de WhatsApp + e-mail em 1h-24h pode recuperar 15-30% dos leads."
+  },
+  {
+   "level": "positivo",
+   "icon": "cash",
+   "tag": "CPM EFICIENTE",
+   "title": "CPM médio do RE em R$20 — custo de entrega eficiente",
+   "body": "CPM abaixo de R$20 indica boa relevância. Aproveitar para escalar 15-20%/semana."
   },
   {
    "level": "info",
    "icon": "profit",
    "tag": "MARGEM",
-   "title": "Margem líquida (após Hubla): 93.0% — R$10,946 de 35 vendas",
-   "body": "De R$11,774 faturados, R$10,946 chega líquido (margem 93.0%). Com R$1,966 em mídia, o lucro operacional é R$8,981 (ROI 457%). Para cada R$1 investido, retornam R$5.99."
+   "title": "Margem líquida (após Hubla): 93.0% — R$12,671 de 42 vendas",
+   "body": "De R$13,616 faturados, R$12,671 chega líquido (margem 93.0%). Com R$2,180 em mídia, o lucro operacional é R$10,491 (ROI 481%). Para cada R$1 investido, retornam R$6.25."
   }
  ],
  "fb_split": {
   "frio": {
-   "faturas": 6,
-   "fat": 941.0
+   "faturas": 8,
+   "fat": 1333.0
   },
   "quente": {
-   "faturas": 3,
-   "fat": 480.0
+   "faturas": 5,
+   "fat": 970.0
   },
   "outros": {
    "faturas": 0,
@@ -139091,10 +139613,10 @@
   }
  },
  "_validation": {
-  "period_label": "01 a 8 de dezembro de 2026",
+  "period_label": "01 a 9 de dezembro de 2026",
   "period_start": "2026-12-01",
-  "period_end": "2026-12-08",
-  "generated_at": "2026-12-08 13:48:04",
+  "period_end": "2026-12-09",
+  "generated_at": "2026-12-09 09:35:26",
   "checks": [
    {
     "name": "Período cobre mês corrente",
@@ -139106,29 +139628,29 @@
    {
     "name": "Faturas RE (XLSX → JSON)",
     "ok": true,
-    "expected": 14,
-    "got": 14,
+    "expected": 18,
+    "got": 18,
     "critical": true
    },
    {
     "name": "Faturas PSI (XLSX → JSON)",
     "ok": true,
-    "expected": 0,
-    "got": 0,
+    "expected": 1,
+    "got": 1,
     "critical": true
    },
    {
     "name": "Faturamento RE bruto",
     "ok": true,
-    "expected": 2254.0,
-    "got": 2254.0,
+    "expected": 3136.0,
+    "got": 3136.0,
     "critical": true
    },
    {
     "name": "Faturamento PSI bruto",
     "ok": true,
-    "expected": 0,
-    "got": 0.0,
+    "expected": 297.0,
+    "got": 297.0,
     "critical": true
    },
    {
@@ -139155,11 +139677,13 @@
    {
     "name": "Soma daily[mês] == totals.fat",
     "ok": true,
-    "expected": 11773.68,
-    "got": 11773.68,
+    "expected": 13616.38,
+    "got": 13616.38,
     "critical": false
    }
   ],
-  "warnings": []
+  "warnings": [
+   "PSI tem 1 vendas mas spend=0. Confira se DADOS PSI08.csv tem dados do mês corrente."
+  ]
  }
 }
