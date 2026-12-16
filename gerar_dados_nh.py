@@ -296,10 +296,90 @@ CAMP_META = {
     "[CBC] [Vendas] [Carrinho] [Quente] - CBO":                     {"prod":"CBC","aud":"Quente","creat":"Misto","obj":"sales","status":"PAUSED","freq":1.30},
     "[CBC] [Alcance] [Carrinho] [Quente] - CBO":                    {"prod":"CBC","aud":"Quente","creat":"Estáticos","obj":"sales","status":"PAUSED","freq":1.30},
 }
+
+# ── AUTO-CADASTRO de campanhas com gasto (pedido do Guilherme, 16/dez/2026) ──
+# Toda campanha com gasto no ano que aparece nas abas DADOS (RE/PSI08/IFE) ou no
+# ads_daily.csv e NÃO está no CAMP_META acima é cadastrada aqui automaticamente.
+# Antes ela ficava fora da aba Campanhas (sem card, sem vendas atribuídas e sem
+# ROAS) até alguém editar este arquivo à mão. O produto, o público e o tipo de
+# criativo são deduzidos das tags do nome. As linhas fixas acima têm prioridade:
+# para corrigir o que foi deduzido, copie a campanha para o CAMP_META.
+# Se a campanha só existe no ads_daily.csv (nenhuma aba DADOS), o spend dela vem
+# do ads_daily.csv e fica só na aba Campanhas (ADS_SPEND_CAMPS), como FPI/CBC.
+CAMP_ALIAS['[PSI08] [Compra] [Quente] [Teste Criativos] [Estáticos] - AB'] = \
+    '[PSI08] [Compra] [Quente] [Teste Criativos] [Estáticos] - ABO'  # nome truncado na aba DADOS PSI08
+_AUTO_SKIP = {"[INSTA] [Seguidores] [Frio] - ABO"}   # tratada à parte (followers)
+_PROD_TAGS = [('[PSI08]','PSI'),('[PSI]','PSI'),('[RE]','RE'),('[IFE]','IFE'),('[Imersão]','IFE'),
+              ('[FPI]','FPI'),('[CBC]','CBC'),('[BF26]','CBC'),('[Black Friday]','CBC')]
+def _infer_camp_meta(name, sheet_prod=None, last=''):
+    prod = next((p for t,p in _PROD_TAGS if name.startswith(t)), None)
+    if prod is None:
+        prod = next((p for t,p in _PROD_TAGS if t in name), None)
+    if prod is None:                       # nome sem tag: vale a aba DADOS de onde veio
+        prod = sheet_prod or ('PSI' if 'PSI' in name.upper() else 'OUTRO')
+    _lo = name.lower()
+    aud = ('Quente' if ('[quente]' in _lo or 'warm' in _lo or 'rmkt' in _lo or 'remarketing' in _lo)
+           else 'Frio' if ('[frio]' in _lo or 'cold' in _lo) else 'Misto')
+    # gastou nos últimos 3 dias → ACTIVE; senão PAUSED (o front esconde pausadas no "Mês completo")
+    _act = bool(last) and (datetime.now() - datetime.strptime(last, '%Y-%m-%d')).days <= 3
+    creat = ('Vídeos' if '[Vídeos]' in name else 'Estáticos' if '[Estáticos]' in name
+             else 'ADV+' if '[ADV+]' in name else 'Misto')
+    return {"prod":prod,"aud":aud,"creat":creat,"obj":"sales","status":"ACTIVE" if _act else "PAUSED",
+            "freq":1.30,"auto":True}
+
+def _auto_scan_camps():
+    """{nome: {'sheet':bool,'ads':bool,'spend':float,'last':'AAAA-MM-DD'}} com gasto no ano."""
+    found = {}
+    def _add(name, iso, spend, src):
+        name = (name or '').strip()
+        if not name or spend <= 0: return
+        e = found.setdefault(name, {'sheet':False,'ads':False,'spend':0.0,'last':'','sheet_prod':None})
+        e['sheet' if src != 'ads' else 'ads'] = True; e['spend'] += spend; e['last'] = max(e['last'], iso)
+        if src != 'ads' and not e['sheet_prod']: e['sheet_prod'] = src
+    _y = str(datetime.now().year)
+    for _pat, _sp in (('*DADOS RE*.csv','RE'),('*DADOS PSI08*.csv','PSI'),('*DADOS IFE*.csv','IFE')):
+        _fs = sorted(glob.glob(f'{BASE_DATA}/{_pat}'), key=os.path.getmtime)
+        if not _fs: continue
+        with open(_fs[-1], encoding='utf-8') as f:
+            for row in csv.DictReader(f):
+                dt = parse_day_col(row.get('Day',''))
+                if not dt or str(dt.year) != _y: continue
+                _add(row.get('Campaign Name'), dt.strftime('%Y-%m-%d'), n(row.get('Amount Spent',0)), _sp)
+    _af = os.path.join(BASE_DATA, 'ads_daily.csv')
+    if os.path.exists(_af):
+        with open(_af, encoding='utf-8') as f:
+            for row in csv.DictReader(f):
+                dt = parse_day_col(row.get('Day',''))
+                if not dt or str(dt.year) != _y: continue
+                _add(row.get('Campaign name'), dt.strftime('%Y-%m-%d'), n(row.get('Amount Spent',0)), 'ads')
+    return found
+
+_known_keys = {re.sub(r'[^a-z0-9]','',c.lower()) for c in CAMP_META}
+_known_keys |= {re.sub(r'[^a-z0-9]','',c.lower()) for c in CAMP_ALIAS}
+AUTO_ADS_ONLY = set()
+AUTO_CAMPS = []
+for _nm, _e in sorted(_auto_scan_camps().items()):
+    if _nm in _AUTO_SKIP or _nm.startswith('[INSTA]'): continue
+    if re.sub(r'[^a-z0-9]','',_nm.lower()) in _known_keys: continue
+    CAMP_META[_nm] = _infer_camp_meta(_nm, _e['sheet_prod'], _e['last'])
+    _known_keys.add(re.sub(r'[^a-z0-9]','',_nm.lower()))
+    if not _e['sheet']: AUTO_ADS_ONLY.add(_nm)
+    AUTO_CAMPS.append((_nm, _e))
+AUTO_CAMPS_SHEET = {_nm for _nm,_e in AUTO_CAMPS if _e['sheet']}  # spend já vem da aba DADOS
+if AUTO_CAMPS:
+    print(f"[Auto-cadastro] {len(AUTO_CAMPS)} campanha(s) com gasto fora do CAMP_META, cadastradas automaticamente:")
+    for _nm, _e in AUTO_CAMPS:
+        _src = 'aba DADOS' if _e['sheet'] else 'só ads_daily.csv (spend fora do totals)'
+        print(f"   + {_nm}  prod={CAMP_META[_nm]['prod']}  R${_e['spend']:.2f} no ano, último gasto {_e['last']}  [{_src}]")
+        if not _e['sheet'] and CAMP_META[_nm]['prod'] in ('RE','PSI','IFE'):
+            print(f"     ⚠️  campanha de {CAMP_META[_nm]['prod']} sem linha na aba DADOS: o spend dela NÃO entra no ROAS consolidado")
+else:
+    print("[Auto-cadastro] nenhuma campanha nova — todas as campanhas com gasto já estão no CAMP_META")
 # Campanhas cujo spend NÃO está em nenhuma aba DADOS da planilha. O spend delas
 # sai do ads_daily.csv (soma dos anúncios por dia) e entra só na aba Campanhas
 # (meta_by_camp/camps_dia) — fica FORA do totals.spend e do ROAS consolidado.
-ADS_SPEND_CAMPS = {c for c,m in CAMP_META.items() if m['prod'] in ('FPI','CBC')} | {"[Imersão] [Alcance] [Quente] - ABO"}
+ADS_SPEND_CAMPS = ({c for c,m in CAMP_META.items() if m['prod'] in ('FPI','CBC') and c not in AUTO_CAMPS_SHEET}
+                   | {"[Imersão] [Alcance] [Quente] - ABO"} | AUTO_ADS_ONLY)
 FPI_CAMPS = [c for c,m in CAMP_META.items() if m['prod']=='FPI']
 def is_fpi_t10(p): return 'Primeira Infância - Turma 10' in str(p)
 
