@@ -1,36 +1,36 @@
 {
  "period": {
   "start": "2026-12-01",
-  "end": "2026-12-17",
-  "label": "01 a 17 de dezembro de 2026",
-  "days_elapsed": 17,
+  "end": "2026-12-18",
+  "label": "01 a 18 de dezembro de 2026",
+  "days_elapsed": 18,
   "days_month": 31
  },
- "_v": 1797511004336,
+ "_v": 1797596496102,
  "totals": {
-  "spend": 6763.88,
-  "spend_sales": 6763.88,
+  "spend": 7568.4,
+  "spend_sales": 7568.4,
   "spend_insta": 0.0,
-  "impressions": 387889,
-  "impressions_sales": 387889,
-  "fat": 23987.78,
-  "total": 25080.0,
-  "nh": 22378.1,
-  "hubla_fee": 2701.9,
-  "faturas": 103,
-  "units": 126,
-  "abandoned": 63,
-  "checkouts": 166,
-  "ob_count": 23,
-  "ob_val": 2440.0,
-  "fat_with_ob": 18,
-  "cpa": 65.67,
-  "roas": 3.55,
-  "roas_sales": 3.55,
-  "lucro": 15614.22,
-  "roi": 230.85,
-  "ticket": 232.89,
-  "conv_checkout": 62.05
+  "impressions": 425515,
+  "impressions_sales": 425515,
+  "fat": 25790.78,
+  "total": 26962.4,
+  "nh": 24068.12,
+  "hubla_fee": 2894.28,
+  "faturas": 115,
+  "units": 139,
+  "abandoned": 68,
+  "checkouts": 183,
+  "ob_count": 24,
+  "ob_val": 2332.0,
+  "fat_with_ob": 19,
+  "cpa": 65.81,
+  "roas": 3.41,
+  "roas_sales": 3.41,
+  "lucro": 16499.72,
+  "roi": 218.01,
+  "ticket": 224.27,
+  "conv_checkout": 62.84
  },
  "daily": [
   {
@@ -105279,9 +105279,9 @@
   {
    "day": 16,
    "date": "2026-12-16",
-   "spend": 792.21,
-   "spend_sales": 792.21,
-   "impressions": 40463,
+   "spend": 792.39,
+   "spend_sales": 792.39,
+   "impressions": 40481,
    "faturas": 11,
    "units": 17,
    "fat": 1931.0,
@@ -105294,7 +105294,7 @@
    "fat_re": 1784.0,
    "fat_psi": 147.0,
    "fat_ife": 0.0,
-   "spend_re": 792.21,
+   "spend_re": 792.39,
    "spend_psi": 0.0,
    "faturas_re": 10,
    "faturas_psi": 1,
@@ -105329,15 +105329,15 @@
    "prods_dia": [
     {
      "name": "Regulando as Emoções",
-     "fat": 921.0,
-     "faturas": 6,
-     "units": 7
+     "fat": 1127.0,
+     "faturas": 7,
+     "units": 9
     },
     {
      "name": "O Mapa da Avaliação - Autismo",
-     "fat": 618.0,
-     "faturas": 3,
-     "units": 6
+     "fat": 412.0,
+     "faturas": 2,
+     "units": 4
     },
     {
      "name": "Recursos Exclusivos Divertidamente 2",
@@ -105409,40 +105409,40 @@
    "camps_dia": [
     {
      "name": "[RE] [Compra] [Quente] - ABO",
-     "spend": 134.3,
-     "impressions": 7883,
-     "reach": 6064,
+     "spend": 134.32,
+     "impressions": 7888,
+     "reach": 6068,
      "fat": 186.0,
      "faturas": 1.0
     },
     {
      "name": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
-     "spend": 115.39,
-     "impressions": 5294,
-     "reach": 4235,
+     "spend": 115.42,
+     "impressions": 5297,
+     "reach": 4238,
      "fat": 245.0,
      "faturas": 1.0
     },
     {
      "name": "[RE] [Compra] [Frio] [Melhores Estáticos] [Cargos] - ABO",
-     "spend": 97.04,
-     "impressions": 6277,
-     "reach": 4828,
+     "spend": 97.05,
+     "impressions": 6278,
+     "reach": 4829,
      "fat": 294.0,
      "faturas": 2.0
     },
     {
      "name": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
-     "spend": 445.48,
-     "impressions": 21009,
-     "reach": 16161,
+     "spend": 445.6,
+     "impressions": 21018,
+     "reach": 16168,
      "fat": 912.0,
      "faturas": 5.0
     }
    ],
    "funnel_clicks_re": 226,
    "funnel_lpv_re": 175,
-   "funnel_imp_re": 40463,
+   "funnel_imp_re": 40481,
    "funnel_clicks_psi": 0,
    "funnel_lpv_psi": 0,
    "funnel_imp_psi": 0,
@@ -105625,7 +105625,7 @@
     {
      "name": "O Mapa da Avaliação - Autismo",
      "count": 4,
-     "val": 0.0
+     "val": 59.0
     },
     {
      "name": "Recursos Exclusivos Divertidamente 2",
@@ -105650,26 +105650,386 @@
   {
    "day": 17,
    "date": "2026-12-17",
-   "spend": 209.07,
-   "spend_sales": 209.07,
-   "impressions": 8136,
-   "faturas": 3,
-   "units": 3,
-   "fat": 441.0,
-   "nh": 418.23,
-   "abandoned": 4,
-   "checkouts": 7,
-   "abandoned_re": 4,
+   "spend": 802.71,
+   "spend_sales": 802.71,
+   "impressions": 37570,
+   "faturas": 14,
+   "units": 15,
+   "fat": 2097.0,
+   "nh": 1971.81,
+   "abandoned": 8,
+   "checkouts": 22,
+   "abandoned_re": 7,
+   "abandoned_psi": 1,
+   "abandoned_ife": 0,
+   "fat_re": 1803.0,
+   "fat_psi": 294.0,
+   "fat_ife": 0.0,
+   "spend_re": 802.71,
+   "spend_psi": 0.0,
+   "faturas_re": 12,
+   "faturas_psi": 2,
+   "units_re": 13,
+   "units_psi": 2,
+   "spend_ife": 0.0,
+   "faturas_ife": 0,
+   "units_ife": 0,
+   "prods_dia_ife": [],
+   "funnel_clicks_ife": 0,
+   "funnel_lpv_ife": 0,
+   "funnel_imp_ife": 0,
+   "origins_ife": [],
+   "fb_split_ife": {
+    "frio": {
+     "fat": 0.0,
+     "faturas": 0
+    },
+    "quente": {
+     "fat": 0.0,
+     "faturas": 0
+    },
+    "outros": {
+     "fat": 0.0,
+     "faturas": 0
+    }
+   },
+   "regioes_ife": [],
+   "pay_dist_ife": [],
+   "parc_dist_ife": [],
+   "ob_detail_ife": [],
+   "prods_dia": [
+    {
+     "name": "Regulando as Emoções",
+     "fat": 1803.0,
+     "faturas": 12,
+     "units": 13
+    },
+    {
+     "name": "Curso Psi: 0-8",
+     "fat": 294.0,
+     "faturas": 2,
+     "units": 2
+    }
+   ],
+   "prods_dia_all": [
+    {
+     "name": "Regulando as Emoções",
+     "fat": 1764.0,
+     "faturas": 12,
+     "units": 12
+    },
+    {
+     "name": "Curso Psi: 0-8",
+     "fat": 294.0,
+     "faturas": 2,
+     "units": 2
+    },
+    {
+     "name": "Recursos Exclusivos Divertidamente 2",
+     "fat": 39.0,
+     "faturas": 1,
+     "units": 1
+    }
+   ],
+   "prods_dia_re": [
+    {
+     "name": "Regulando as Emoções",
+     "fat": 1764.0,
+     "faturas": 12,
+     "units": 12
+    },
+    {
+     "name": "Recursos Exclusivos Divertidamente 2",
+     "fat": 39.0,
+     "faturas": 1,
+     "units": 1
+    }
+   ],
+   "prods_dia_psi": [
+    {
+     "name": "Curso Psi: 0-8",
+     "fat": 294.0,
+     "faturas": 2,
+     "units": 2
+    }
+   ],
+   "camps_dia": [
+    {
+     "name": "[RE] [Compra] [Quente] - ABO",
+     "spend": 147.21,
+     "impressions": 8585,
+     "reach": 6604,
+     "fat": 147.0,
+     "faturas": 1.0
+    },
+    {
+     "name": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
+     "spend": 115.86,
+     "impressions": 5779,
+     "reach": 4623,
+     "fat": 588.0,
+     "faturas": 4.0
+    },
+    {
+     "name": "[RE] [Compra] [Frio] [Melhores Estáticos] [Cargos] - ABO",
+     "spend": 57.74,
+     "impressions": 3972,
+     "reach": 3055,
+     "fat": 0.0,
+     "faturas": 0.0
+    },
+    {
+     "name": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+     "spend": 481.9,
+     "impressions": 19234,
+     "reach": 14795,
+     "fat": 921.0,
+     "faturas": 6.0
+    }
+   ],
+   "funnel_clicks_re": 226,
+   "funnel_lpv_re": 189,
+   "funnel_imp_re": 37570,
+   "funnel_clicks_psi": 0,
+   "funnel_lpv_psi": 0,
+   "funnel_imp_psi": 0,
+   "origins": [
+    {
+     "name": "Facebook Ads",
+     "fat": 1656.0,
+     "faturas": 11
+    },
+    {
+     "name": "Instagram — Bio",
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "name": "Sem origem",
+     "fat": 294.0,
+     "faturas": 2
+    }
+   ],
+   "fb_split": {
+    "frio": {
+     "fat": 1509.0,
+     "faturas": 10
+    },
+    "quente": {
+     "fat": 147.0,
+     "faturas": 1
+    },
+    "outros": {
+     "fat": 0.0,
+     "faturas": 0
+    }
+   },
+   "regioes": [
+    {
+     "name": "Sul",
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "name": "Não informado",
+     "fat": 1950.0,
+     "faturas": 13
+    }
+   ],
+   "pay_dist": [
+    {
+     "method": "Cartão de Crédito",
+     "count": 7
+    },
+    {
+     "method": "PIX",
+     "count": 4
+    },
+    {
+     "method": "Apple Pay",
+     "count": 2
+    },
+    {
+     "method": "Google Pay",
+     "count": 1
+    }
+   ],
+   "parc_dist": [
+    {
+     "n": 1,
+     "count": 1
+    },
+    {
+     "n": 2,
+     "count": 3
+    },
+    {
+     "n": 3,
+     "count": 1
+    },
+    {
+     "n": 12,
+     "count": 2
+    }
+   ],
+   "origins_re": [
+    {
+     "name": "Facebook Ads",
+     "fat": 1656.0,
+     "faturas": 11
+    },
+    {
+     "name": "Instagram — Bio",
+     "fat": 147.0,
+     "faturas": 1
+    }
+   ],
+   "origins_psi": [
+    {
+     "name": "Sem origem",
+     "fat": 294.0,
+     "faturas": 2
+    }
+   ],
+   "fb_split_re": {
+    "frio": {
+     "fat": 1509.0,
+     "faturas": 10
+    },
+    "quente": {
+     "fat": 147.0,
+     "faturas": 1
+    },
+    "outros": {
+     "fat": 0.0,
+     "faturas": 0
+    }
+   },
+   "fb_split_psi": {
+    "frio": {
+     "fat": 0.0,
+     "faturas": 0
+    },
+    "quente": {
+     "fat": 0.0,
+     "faturas": 0
+    },
+    "outros": {
+     "fat": 0.0,
+     "faturas": 0
+    }
+   },
+   "regioes_re": [
+    {
+     "name": "Não informado",
+     "fat": 1803.0,
+     "faturas": 12
+    }
+   ],
+   "regioes_psi": [
+    {
+     "name": "Sul",
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "name": "Não informado",
+     "fat": 147.0,
+     "faturas": 1
+    }
+   ],
+   "pay_dist_re": [
+    {
+     "method": "Cartão de Crédito",
+     "count": 5
+    },
+    {
+     "method": "PIX",
+     "count": 4
+    },
+    {
+     "method": "Apple Pay",
+     "count": 2
+    },
+    {
+     "method": "Google Pay",
+     "count": 1
+    }
+   ],
+   "pay_dist_psi": [
+    {
+     "method": "Cartão de Crédito",
+     "count": 2
+    }
+   ],
+   "parc_dist_re": [
+    {
+     "n": 1,
+     "count": 1
+    },
+    {
+     "n": 2,
+     "count": 2
+    },
+    {
+     "n": 12,
+     "count": 2
+    }
+   ],
+   "parc_dist_psi": [
+    {
+     "n": 2,
+     "count": 1
+    },
+    {
+     "n": 3,
+     "count": 1
+    }
+   ],
+   "ob_detail_re": [
+    {
+     "name": "Recursos Exclusivos Divertidamente 2",
+     "count": 1,
+     "val": 39.0
+    }
+   ],
+   "ob_detail_psi": [],
+   "mes_corrente": true,
+   "fat_pago_re": 1656.0,
+   "faturas_pago_re": 11,
+   "abandoned_pago_re": 4,
+   "fat_pago_psi": 0.0,
+   "faturas_pago_psi": 0,
+   "abandoned_pago_psi": 0,
+   "fat_pago_ife": 0.0,
+   "faturas_pago_ife": 0,
+   "abandoned_pago_ife": 0,
+   "month": 12,
+   "year": 2026
+  },
+  {
+   "day": 18,
+   "date": "2026-12-18",
+   "spend": 210.7,
+   "spend_sales": 210.7,
+   "impressions": 8174,
+   "faturas": 1,
+   "units": 1,
+   "fat": 147.0,
+   "nh": 136.44,
+   "abandoned": 1,
+   "checkouts": 2,
+   "abandoned_re": 1,
    "abandoned_psi": 0,
    "abandoned_ife": 0,
-   "fat_re": 441.0,
+   "fat_re": 147.0,
    "fat_psi": 0.0,
    "fat_ife": 0.0,
-   "spend_re": 209.07,
+   "spend_re": 210.7,
    "spend_psi": 0.0,
-   "faturas_re": 3,
+   "faturas_re": 1,
    "faturas_psi": 0,
-   "units_re": 3,
+   "units_re": 1,
    "units_psi": 0,
    "spend_ife": 0.0,
    "faturas_ife": 0,
@@ -105700,79 +106060,79 @@
    "prods_dia": [
     {
      "name": "Regulando as Emoções",
-     "fat": 441.0,
-     "faturas": 3,
-     "units": 3
+     "fat": 147.0,
+     "faturas": 1,
+     "units": 1
     }
    ],
    "prods_dia_all": [
     {
      "name": "Regulando as Emoções",
-     "fat": 441.0,
-     "faturas": 3,
-     "units": 3
+     "fat": 147.0,
+     "faturas": 1,
+     "units": 1
     }
    ],
    "prods_dia_re": [
     {
      "name": "Regulando as Emoções",
-     "fat": 441.0,
-     "faturas": 3,
-     "units": 3
+     "fat": 147.0,
+     "faturas": 1,
+     "units": 1
     }
    ],
    "prods_dia_psi": [],
    "camps_dia": [
     {
      "name": "[RE] [Compra] [Quente] - ABO",
-     "spend": 27.73,
-     "impressions": 1365,
-     "reach": 1050,
+     "spend": 26.32,
+     "impressions": 1240,
+     "reach": 954,
      "fat": 0.0,
      "faturas": 0.0
     },
     {
      "name": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
-     "spend": 33.31,
-     "impressions": 1350,
-     "reach": 1080,
+     "spend": 32.16,
+     "impressions": 1232,
+     "reach": 986,
      "fat": 147.0,
      "faturas": 1.0
     },
     {
      "name": "[RE] [Compra] [Frio] [Melhores Estáticos] [Cargos] - ABO",
-     "spend": 15.26,
-     "impressions": 876,
-     "reach": 674,
+     "spend": 12.85,
+     "impressions": 885,
+     "reach": 681,
      "fat": 0.0,
      "faturas": 0.0
     },
     {
      "name": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
-     "spend": 132.77,
-     "impressions": 4545,
-     "reach": 3496,
-     "fat": 294.0,
-     "faturas": 2.0
+     "spend": 139.37,
+     "impressions": 4817,
+     "reach": 3705,
+     "fat": 0.0,
+     "faturas": 0.0
     }
    ],
    "funnel_clicks_re": 60,
-   "funnel_lpv_re": 44,
-   "funnel_imp_re": 8136,
+   "funnel_lpv_re": 42,
+   "funnel_imp_re": 8174,
    "funnel_clicks_psi": 0,
    "funnel_lpv_psi": 0,
    "funnel_imp_psi": 0,
    "origins": [
     {
      "name": "Facebook Ads",
-     "fat": 441.0,
-     "faturas": 3
+     "fat": 147.0,
+     "faturas": 1
     }
    ],
    "fb_split": {
     "frio": {
-     "fat": 441.0,
-     "faturas": 3
+     "fat": 147.0,
+     "faturas": 1
     },
     "quente": {
      "fat": 0.0,
@@ -105786,42 +106146,29 @@
    "regioes": [
     {
      "name": "Não informado",
-     "fat": 441.0,
-     "faturas": 3
+     "fat": 147.0,
+     "faturas": 1
     }
    ],
    "pay_dist": [
     {
-     "method": "Cartão de Crédito",
-     "count": 3
-    }
-   ],
-   "parc_dist": [
-    {
-     "n": 1,
-     "count": 1
-    },
-    {
-     "n": 2,
-     "count": 1
-    },
-    {
-     "n": 12,
+     "method": "PIX",
      "count": 1
     }
    ],
+   "parc_dist": [],
    "origins_re": [
     {
      "name": "Facebook Ads",
-     "fat": 441.0,
-     "faturas": 3
+     "fat": 147.0,
+     "faturas": 1
     }
    ],
    "origins_psi": [],
    "fb_split_re": {
     "frio": {
-     "fat": 441.0,
-     "faturas": 3
+     "fat": 147.0,
+     "faturas": 1
     },
     "quente": {
      "fat": 0.0,
@@ -105849,39 +106196,26 @@
    "regioes_re": [
     {
      "name": "Não informado",
-     "fat": 441.0,
-     "faturas": 3
+     "fat": 147.0,
+     "faturas": 1
     }
    ],
    "regioes_psi": [],
    "pay_dist_re": [
     {
-     "method": "Cartão de Crédito",
-     "count": 3
+     "method": "PIX",
+     "count": 1
     }
    ],
    "pay_dist_psi": [],
-   "parc_dist_re": [
-    {
-     "n": 1,
-     "count": 1
-    },
-    {
-     "n": 2,
-     "count": 1
-    },
-    {
-     "n": 12,
-     "count": 1
-    }
-   ],
+   "parc_dist_re": [],
    "parc_dist_psi": [],
    "ob_detail_re": [],
    "ob_detail_psi": [],
    "mes_corrente": true,
-   "fat_pago_re": 441.0,
-   "faturas_pago_re": 3,
-   "abandoned_pago_re": 2,
+   "fat_pago_re": 147.0,
+   "faturas_pago_re": 1,
+   "abandoned_pago_re": 1,
    "fat_pago_psi": 0.0,
    "faturas_pago_psi": 0,
    "abandoned_pago_psi": 0,
@@ -105942,20 +106276,20 @@
    "label": "15–21 dez",
    "d0": 15,
    "d1": 21,
-   "spend": 1742.8,
-   "spend_sales": 1742.8,
-   "fat": 4214.0,
-   "units": 34,
-   "faturas": 26,
-   "nh": 3986.73,
-   "abandoned": 17,
-   "checkouts": 43,
+   "spend": 2547.32,
+   "spend_sales": 2547.32,
+   "fat": 6017.0,
+   "units": 47,
+   "faturas": 38,
+   "nh": 5676.75,
+   "abandoned": 22,
+   "checkouts": 60,
    "cpa": 67.03,
-   "roas": 2.42,
-   "lucro": 2243.93,
-   "conv_checkout": 60.47,
-   "fat_re": 4067.0,
-   "fat_psi": 147.0,
+   "roas": 2.36,
+   "lucro": 3129.43,
+   "conv_checkout": 63.33,
+   "fat_re": 5576.0,
+   "fat_psi": 441.0,
    "fat_ife": 0.0,
    "has_data": true
   },
@@ -106007,31 +106341,31 @@
  "products_paid": {
   "RE": {
    "code": "RE",
-   "spend": 6763.88,
-   "impressions": 387889,
-   "reach": 301432,
-   "faturas": 69,
-   "units": 92,
-   "fat": 11260.0,
-   "nh": 10604.22,
-   "total": 11260.0,
-   "ob": 18,
-   "cpa": 98.03,
-   "roas": 1.66,
-   "roas_nh": 1.57,
-   "lucro": 3840.34,
-   "roi": 56.78,
-   "ticket": 163.19,
-   "cpm": 17.44,
-   "abandoned": 54,
-   "checkouts": 123,
-   "compras": 69,
-   "funnel_clicks": 2105,
-   "funnel_lpv": 1709,
-   "funnel_ctr": 0.54,
-   "funnel_cpc": 3.21,
+   "spend": 7568.4,
+   "impressions": 425515,
+   "reach": 330550,
+   "faturas": 79,
+   "units": 103,
+   "fat": 12769.0,
+   "nh": 12017.63,
+   "total": 12769.0,
+   "ob": 19,
+   "cpa": 95.8,
+   "roas": 1.69,
+   "roas_nh": 1.59,
+   "lucro": 4449.23,
+   "roi": 58.79,
+   "ticket": 161.63,
+   "cpm": 17.79,
+   "abandoned": 58,
+   "checkouts": 137,
+   "compras": 79,
+   "funnel_clicks": 2331,
+   "funnel_lpv": 1896,
+   "funnel_ctr": 0.55,
+   "funnel_cpc": 3.25,
    "funnel_source": "planilha",
-   "conv_checkout": 56.1,
+   "conv_checkout": 57.66,
    "weeks": [
     {
      "id": "S1",
@@ -106041,8 +106375,8 @@
      "spend": 1869.97,
      "fat": 2068.0,
      "faturas": 13,
-     "nh": 1947.56,
-     "lucro": 77.59,
+     "nh": 1946.31,
+     "lucro": 76.34,
      "impressions": 90708,
      "has_data": true
     },
@@ -106054,8 +106388,8 @@
      "spend": 3151.11,
      "fat": 5125.0,
      "faturas": 31,
-     "nh": 4826.52,
-     "lucro": 1675.41,
+     "nh": 4823.43,
+     "lucro": 1672.32,
      "impressions": 214614,
      "has_data": true
     },
@@ -106064,12 +106398,12 @@
      "label": "15–21 dez",
      "d0": 15,
      "d1": 21,
-     "spend": 1742.8,
-     "fat": 4067.0,
-     "faturas": 25,
-     "nh": 3830.14,
-     "lucro": 2087.34,
-     "impressions": 82567,
+     "spend": 2547.32,
+     "fat": 5576.0,
+     "faturas": 35,
+     "nh": 5247.89,
+     "lucro": 2700.57,
+     "impressions": 120193,
      "has_data": true
     },
     {
@@ -106129,84 +106463,84 @@
    },
    "pay_dist": [
     {
-     "method": "Cartão de Crédito",
-     "count": 27,
-     "pct": 45.0
+     "method": "PIX",
+     "count": 30,
+     "pct": 42.25
     },
     {
-     "method": "PIX",
-     "count": 25,
-     "pct": 41.67
+     "method": "Cartão de Crédito",
+     "count": 30,
+     "pct": 42.25
     },
     {
      "method": "Apple Pay",
-     "count": 7,
-     "pct": 11.67
+     "count": 9,
+     "pct": 12.68
     },
     {
      "method": "Google Pay",
-     "count": 1,
-     "pct": 1.67
+     "count": 2,
+     "pct": 2.82
     }
    ],
    "parc_dist": [
     {
      "n": 1,
      "count": 4,
-     "pct": 14.81
+     "pct": 13.33
     },
     {
      "n": 2,
-     "count": 7,
-     "pct": 25.93
+     "count": 9,
+     "pct": 30.0
     },
     {
      "n": 3,
      "count": 3,
-     "pct": 11.11
+     "pct": 10.0
     },
     {
      "n": 4,
      "count": 1,
-     "pct": 3.7
+     "pct": 3.33
     },
     {
      "n": 5,
      "count": 1,
-     "pct": 3.7
+     "pct": 3.33
     },
     {
      "n": 6,
      "count": 2,
-     "pct": 7.41
+     "pct": 6.67
     },
     {
      "n": 8,
      "count": 2,
-     "pct": 7.41
+     "pct": 6.67
     },
     {
      "n": 10,
      "count": 1,
-     "pct": 3.7
+     "pct": 3.33
     },
     {
      "n": 12,
-     "count": 6,
-     "pct": 22.22
+     "count": 7,
+     "pct": 23.33
     }
    ],
-   "ob_val": 548.0,
+   "ob_val": 646.0,
    "ob_detail": [
     {
      "name": "Recursos Exclusivos Divertidamente 2",
-     "count": 12,
-     "val": 332.0
+     "count": 13,
+     "val": 371.0
     },
     {
      "name": "O Mapa da Avaliação - Autismo",
      "count": 11,
-     "val": 216.0
+     "val": 275.0
     }
    ]
   },
@@ -106215,28 +106549,28 @@
    "spend": 0.0,
    "impressions": 0,
    "reach": 0,
-   "faturas": 6,
-   "units": 6,
-   "fat": 1032.0,
-   "nh": 971.45,
-   "total": 1032.0,
+   "faturas": 8,
+   "units": 8,
+   "fat": 1326.0,
+   "nh": 1248.06,
+   "total": 1326.0,
    "ob": 0,
    "cpa": 0.0,
    "roas": 0,
    "roas_nh": 0,
-   "lucro": 971.45,
+   "lucro": 1248.06,
    "roi": 0,
-   "ticket": 172.0,
+   "ticket": 165.75,
    "cpm": 0.0,
-   "abandoned": 0,
-   "checkouts": 6,
-   "compras": 6,
+   "abandoned": 1,
+   "checkouts": 9,
+   "compras": 8,
    "funnel_clicks": 0,
    "funnel_lpv": 0,
    "funnel_ctr": 0,
    "funnel_cpc": 0,
    "funnel_source": "planilha",
-   "conv_checkout": 100.0,
+   "conv_checkout": 88.89,
    "weeks": [
     {
      "id": "S1",
@@ -106259,8 +106593,8 @@
      "spend": 0.0,
      "fat": 885.0,
      "faturas": 5,
-     "nh": 833.07,
-     "lucro": 833.07,
+     "nh": 832.98,
+     "lucro": 832.98,
      "impressions": 0,
      "has_data": true
     },
@@ -106270,10 +106604,10 @@
      "d0": 15,
      "d1": 21,
      "spend": 0.0,
-     "fat": 147.0,
-     "faturas": 1,
-     "nh": 138.38,
-     "lucro": 138.38,
+     "fat": 441.0,
+     "faturas": 3,
+     "nh": 415.08,
+     "lucro": 415.08,
      "impressions": 0,
      "has_data": true
     },
@@ -106335,40 +106669,40 @@
    "pay_dist": [
     {
      "method": "Cartão de Crédito",
-     "count": 4,
-     "pct": 66.67
+     "count": 6,
+     "pct": 75.0
     },
     {
      "method": "Apple Pay",
      "count": 1,
-     "pct": 16.67
+     "pct": 12.5
     },
     {
      "method": "PIX",
      "count": 1,
-     "pct": 16.67
+     "pct": 12.5
     }
    ],
    "parc_dist": [
     {
      "n": 1,
      "count": 1,
-     "pct": 25.0
+     "pct": 16.67
     },
     {
      "n": 2,
-     "count": 1,
-     "pct": 25.0
+     "count": 2,
+     "pct": 33.33
     },
     {
      "n": 3,
-     "count": 1,
-     "pct": 25.0
+     "count": 2,
+     "pct": 33.33
     },
     {
      "n": 12,
      "count": 1,
-     "pct": 25.0
+     "pct": 16.67
     }
    ],
    "ob_val": 0.0,
@@ -106534,10 +106868,10 @@
    "creat": "Vídeos",
    "obj": "sales",
    "status": "ACTIVE",
-   "spend": 1936.74,
-   "impressions": 99437,
-   "reach": 79548,
-   "cpm": 19.48,
+   "spend": 2051.48,
+   "impressions": 105101,
+   "reach": 84080,
+   "cpm": 19.52,
    "freq": 1.25,
    "days": [
     4,
@@ -106553,15 +106887,16 @@
     14,
     15,
     16,
-    17
+    17,
+    18
    ],
-   "faturas": 15.0,
-   "units": 15.0,
-   "fat": 2401.0,
-   "nh": 2249.55,
-   "cpa": 129.12,
-   "roas": 1.24,
-   "lucro": 312.81,
+   "faturas": 19.0,
+   "units": 19.0,
+   "fat": 2989.0,
+   "nh": 2804.22,
+   "cpa": 107.97,
+   "roas": 1.46,
+   "lucro": 752.74,
    "daily": [
     {
      "day": 4,
@@ -106637,15 +106972,21 @@
     },
     {
      "day": 16,
-     "spend": 115.39,
-     "impressions": 5294,
-     "cpm": 21.8
+     "spend": 115.42,
+     "impressions": 5297,
+     "cpm": 21.79
     },
     {
      "day": 17,
-     "spend": 33.31,
-     "impressions": 1350,
-     "cpm": 24.67
+     "spend": 115.86,
+     "impressions": 5779,
+     "cpm": 20.05
+    },
+    {
+     "day": 18,
+     "spend": 32.16,
+     "impressions": 1232,
+     "cpm": 26.1
     }
    ]
   },
@@ -106657,10 +106998,10 @@
    "creat": "Misto",
    "obj": "sales",
    "status": "ACTIVE",
-   "spend": 1201.95,
-   "impressions": 76127,
-   "reach": 58559,
-   "cpm": 15.79,
+   "spend": 1347.77,
+   "impressions": 84592,
+   "reach": 65071,
+   "cpm": 15.93,
    "freq": 1.3,
    "days": [
     4,
@@ -106676,15 +107017,16 @@
     14,
     15,
     16,
-    17
+    17,
+    18
    ],
-   "faturas": 18.0,
-   "units": 18.0,
-   "fat": 2920.0,
-   "nh": 2755.88,
-   "cpa": 66.78,
-   "roas": 2.43,
-   "lucro": 1553.93,
+   "faturas": 19.0,
+   "units": 19.0,
+   "fat": 3067.0,
+   "nh": 2892.32,
+   "cpa": 70.94,
+   "roas": 2.28,
+   "lucro": 1544.55,
    "daily": [
     {
      "day": 4,
@@ -106760,15 +107102,21 @@
     },
     {
      "day": 16,
-     "spend": 134.3,
-     "impressions": 7883,
-     "cpm": 17.04
+     "spend": 134.32,
+     "impressions": 7888,
+     "cpm": 17.03
     },
     {
      "day": 17,
-     "spend": 27.73,
-     "impressions": 1365,
-     "cpm": 20.32
+     "spend": 147.21,
+     "impressions": 8585,
+     "cpm": 17.15
+    },
+    {
+     "day": 18,
+     "spend": 26.32,
+     "impressions": 1240,
+     "cpm": 21.23
     }
    ]
   },
@@ -106925,10 +107273,10 @@
    "creat": "Misto",
    "obj": "sales",
    "status": "ACTIVE",
-   "spend": 1306.26,
-   "impressions": 72467,
-   "reach": 55743,
-   "cpm": 18.03,
+   "spend": 1361.6,
+   "impressions": 76449,
+   "reach": 58806,
+   "cpm": 17.81,
    "freq": 1.3,
    "days": [
     9,
@@ -106939,15 +107287,16 @@
     14,
     15,
     16,
-    17
+    17,
+    18
    ],
    "faturas": 12.0,
    "units": 12.0,
    "fat": 1862.0,
    "nh": 1747.34,
-   "cpa": 108.86,
-   "roas": 1.43,
-   "lucro": 441.08,
+   "cpa": 113.47,
+   "roas": 1.37,
+   "lucro": 385.74,
    "daily": [
     {
      "day": 9,
@@ -106993,15 +107342,21 @@
     },
     {
      "day": 16,
-     "spend": 97.04,
-     "impressions": 6277,
+     "spend": 97.05,
+     "impressions": 6278,
      "cpm": 15.46
     },
     {
      "day": 17,
-     "spend": 15.26,
-     "impressions": 876,
-     "cpm": 17.42
+     "spend": 57.74,
+     "impressions": 3972,
+     "cpm": 14.54
+    },
+    {
+     "day": 18,
+     "spend": 12.85,
+     "impressions": 885,
+     "cpm": 14.52
     }
    ]
   },
@@ -107052,24 +107407,25 @@
    "creat": "Misto",
    "obj": "sales",
    "status": "ACTIVE",
-   "spend": 1181.91,
-   "impressions": 52132,
-   "reach": 40101,
-   "cpm": 22.67,
+   "spend": 1670.53,
+   "impressions": 71647,
+   "reach": 55112,
+   "cpm": 23.32,
    "freq": 1.3,
    "days": [
     14,
     15,
     16,
-    17
+    17,
+    18
    ],
-   "faturas": 12.0,
-   "units": 12.0,
-   "fat": 1980.0,
-   "nh": 1879.64,
-   "cpa": 98.49,
-   "roas": 1.68,
-   "lucro": 697.73,
+   "faturas": 16.0,
+   "units": 16.0,
+   "fat": 2607.0,
+   "nh": 2465.5,
+   "cpa": 104.41,
+   "roas": 1.56,
+   "lucro": 794.97,
    "daily": [
     {
      "day": 14,
@@ -107085,15 +107441,21 @@
     },
     {
      "day": 16,
-     "spend": 445.48,
-     "impressions": 21009,
+     "spend": 445.6,
+     "impressions": 21018,
      "cpm": 21.2
     },
     {
      "day": 17,
-     "spend": 132.77,
-     "impressions": 4545,
-     "cpm": 29.21
+     "spend": 481.9,
+     "impressions": 19234,
+     "cpm": 25.05
+    },
+    {
+     "day": 18,
+     "spend": 139.37,
+     "impressions": 4817,
+     "cpm": 28.93
     }
    ]
   },
@@ -108157,9 +108519,9 @@
   {
    "campaign": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
    "name": "[RE] AD-V: 14A",
-   "spend": 7963.99,
-   "impressions": 427072,
-   "reach": 356969,
+   "spend": 7964.12,
+   "impressions": 427090,
+   "reach": 356985,
    "freq": 1.2,
    "cpm": 18.65,
    "clicks": 6044,
@@ -109016,6 +109378,28 @@
      "clicks": 0,
      "lpv": 0,
      "reach": 2,
+     "cpm": 10.0,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-17",
+     "spend": 0.1,
+     "impressions": 15,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 15,
+     "cpm": 6.67,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 0.03,
+     "impressions": 3,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 1,
      "cpm": 10.0,
      "fat": 0.0,
      "faturas": 0
@@ -112738,12 +113122,12 @@
   {
    "campaign": "[INSTA] [Seguidores] [Frio] - ABO",
    "name": "[INSTA] AD-C: Zootopia",
-   "spend": 4034.8,
-   "impressions": 752860,
-   "reach": 700433,
+   "spend": 4063.58,
+   "impressions": 756132,
+   "reach": 703547,
    "freq": 1.07,
-   "cpm": 5.36,
-   "clicks": 22399,
+   "cpm": 5.37,
+   "clicks": 22538,
    "ctr": 2.98,
    "cpc": 0.18,
    "lpv": 0,
@@ -114153,12 +114537,23 @@
     },
     {
      "date": "2026-12-17",
-     "spend": 10.09,
-     "impressions": 1078,
-     "clicks": 42,
+     "spend": 30.65,
+     "impressions": 3458,
+     "clicks": 132,
      "lpv": 0,
-     "reach": 995,
-     "cpm": 9.36,
+     "reach": 3271,
+     "cpm": 8.86,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 8.22,
+     "impressions": 892,
+     "clicks": 49,
+     "lpv": 0,
+     "reach": 838,
+     "cpm": 9.22,
      "fat": 0.0,
      "faturas": 0
     }
@@ -120844,19 +121239,19 @@
   {
    "campaign": "[RE] [Compra] [Quente] - ABO",
    "name": "[RE] AD-V: 14A",
-   "spend": 1944.15,
-   "impressions": 127850,
-   "reach": 93209,
+   "spend": 1977.49,
+   "impressions": 129494,
+   "reach": 94625,
    "freq": 1.37,
-   "cpm": 15.21,
-   "clicks": 1162,
-   "ctr": 0.91,
+   "cpm": 15.27,
+   "clicks": 1186,
+   "ctr": 0.92,
    "cpc": 1.67,
    "lpv": 0,
    "lpv_rate": 0.0,
    "fat": 3566.0,
    "faturas": 22,
-   "roas": 1.83,
+   "roas": 1.8,
    "merged": false,
    "copies_count": 0,
    "daily": [
@@ -121566,12 +121961,23 @@
     },
     {
      "date": "2026-12-17",
-     "spend": 1.89,
-     "impressions": 97,
-     "clicks": 1,
+     "spend": 22.46,
+     "impressions": 1215,
+     "clicks": 18,
      "lpv": 0,
-     "reach": 82,
-     "cpm": 19.48,
+     "reach": 1044,
+     "cpm": 18.49,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 12.77,
+     "impressions": 526,
+     "clicks": 7,
+     "lpv": 0,
+     "reach": 454,
+     "cpm": 24.28,
      "fat": 0.0,
      "faturas": 0
     }
@@ -124036,6 +124442,423 @@
   },
   {
    "campaign": "[RE] [Compra] [Quente] - ABO",
+   "name": "[RE] AD-E: 17",
+   "spend": 1384.88,
+   "impressions": 97844,
+   "reach": 61235,
+   "freq": 1.6,
+   "cpm": 14.15,
+   "clicks": 554,
+   "ctr": 0.57,
+   "cpc": 2.5,
+   "lpv": 0,
+   "lpv_rate": 0.0,
+   "fat": 3175.0,
+   "faturas": 20,
+   "roas": 2.29,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-08-01",
+     "spend": 12.78,
+     "impressions": 559,
+     "clicks": 4,
+     "lpv": 0,
+     "reach": 492,
+     "cpm": 22.86,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-02",
+     "spend": 3.65,
+     "impressions": 246,
+     "clicks": 4,
+     "lpv": 0,
+     "reach": 233,
+     "cpm": 14.84,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-04",
+     "spend": 5.5,
+     "impressions": 367,
+     "clicks": 2,
+     "lpv": 0,
+     "reach": 330,
+     "cpm": 14.99,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-05",
+     "spend": 2.66,
+     "impressions": 105,
+     "clicks": 2,
+     "lpv": 0,
+     "reach": 86,
+     "cpm": 25.33,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-07",
+     "spend": 3.77,
+     "impressions": 125,
+     "clicks": 1,
+     "lpv": 0,
+     "reach": 115,
+     "cpm": 30.16,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-08",
+     "spend": 2.81,
+     "impressions": 99,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 90,
+     "cpm": 28.38,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-09",
+     "spend": 1.4,
+     "impressions": 47,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 43,
+     "cpm": 29.79,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-10",
+     "spend": 4.71,
+     "impressions": 154,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 134,
+     "cpm": 30.58,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-11",
+     "spend": 12.39,
+     "impressions": 415,
+     "clicks": 2,
+     "lpv": 0,
+     "reach": 333,
+     "cpm": 29.85,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-12",
+     "spend": 38.46,
+     "impressions": 2407,
+     "clicks": 14,
+     "lpv": 0,
+     "reach": 1570,
+     "cpm": 15.98,
+     "fat": 294.0,
+     "faturas": 2
+    },
+    {
+     "date": "2026-08-13",
+     "spend": 34.09,
+     "impressions": 2840,
+     "clicks": 12,
+     "lpv": 0,
+     "reach": 1779,
+     "cpm": 12.0,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-14",
+     "spend": 37.56,
+     "impressions": 3262,
+     "clicks": 12,
+     "lpv": 0,
+     "reach": 2054,
+     "cpm": 11.52,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-15",
+     "spend": 33.65,
+     "impressions": 2828,
+     "clicks": 10,
+     "lpv": 0,
+     "reach": 1698,
+     "cpm": 11.9,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-16",
+     "spend": 63.07,
+     "impressions": 5006,
+     "clicks": 21,
+     "lpv": 0,
+     "reach": 3671,
+     "cpm": 12.6,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-17",
+     "spend": 71.17,
+     "impressions": 5715,
+     "clicks": 24,
+     "lpv": 0,
+     "reach": 3752,
+     "cpm": 12.45,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-18",
+     "spend": 47.65,
+     "impressions": 3744,
+     "clicks": 17,
+     "lpv": 0,
+     "reach": 2831,
+     "cpm": 12.73,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-19",
+     "spend": 38.23,
+     "impressions": 3493,
+     "clicks": 15,
+     "lpv": 0,
+     "reach": 2683,
+     "cpm": 10.94,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-08-20",
+     "spend": 37.56,
+     "impressions": 2756,
+     "clicks": 17,
+     "lpv": 0,
+     "reach": 2259,
+     "cpm": 13.63,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-21",
+     "spend": 48.66,
+     "impressions": 3870,
+     "clicks": 28,
+     "lpv": 0,
+     "reach": 3027,
+     "cpm": 12.57,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-08-22",
+     "spend": 37.41,
+     "impressions": 2732,
+     "clicks": 21,
+     "lpv": 0,
+     "reach": 2345,
+     "cpm": 13.69,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-23",
+     "spend": 35.94,
+     "impressions": 2786,
+     "clicks": 13,
+     "lpv": 0,
+     "reach": 2295,
+     "cpm": 12.9,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-24",
+     "spend": 15.3,
+     "impressions": 1179,
+     "clicks": 4,
+     "lpv": 0,
+     "reach": 1034,
+     "cpm": 12.98,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-25",
+     "spend": 1.12,
+     "impressions": 112,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 106,
+     "cpm": 10.0,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-26",
+     "spend": 1.99,
+     "impressions": 151,
+     "clicks": 2,
+     "lpv": 0,
+     "reach": 141,
+     "cpm": 13.18,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-08-27",
+     "spend": 0.13,
+     "impressions": 17,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 16,
+     "cpm": 7.65,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-08",
+     "spend": 14.79,
+     "impressions": 1001,
+     "clicks": 24,
+     "lpv": 0,
+     "reach": 624,
+     "cpm": 14.78,
+     "fat": 490.0,
+     "faturas": 2
+    },
+    {
+     "date": "2026-12-09",
+     "spend": 49.82,
+     "impressions": 3304,
+     "clicks": 20,
+     "lpv": 0,
+     "reach": 1801,
+     "cpm": 15.08,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-10",
+     "spend": 74.98,
+     "impressions": 5582,
+     "clicks": 28,
+     "lpv": 0,
+     "reach": 2814,
+     "cpm": 13.43,
+     "fat": 294.0,
+     "faturas": 2
+    },
+    {
+     "date": "2026-12-11",
+     "spend": 64.77,
+     "impressions": 5505,
+     "clicks": 31,
+     "lpv": 0,
+     "reach": 2599,
+     "cpm": 11.77,
+     "fat": 294.0,
+     "faturas": 2
+    },
+    {
+     "date": "2026-12-12",
+     "spend": 58.98,
+     "impressions": 4768,
+     "clicks": 29,
+     "lpv": 0,
+     "reach": 2487,
+     "cpm": 12.37,
+     "fat": 441.0,
+     "faturas": 3
+    },
+    {
+     "date": "2026-12-13",
+     "spend": 73.58,
+     "impressions": 5500,
+     "clicks": 33,
+     "lpv": 0,
+     "reach": 2819,
+     "cpm": 13.38,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-14",
+     "spend": 86.22,
+     "impressions": 6651,
+     "clicks": 32,
+     "lpv": 0,
+     "reach": 3408,
+     "cpm": 12.96,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-15",
+     "spend": 93.99,
+     "impressions": 4530,
+     "clicks": 39,
+     "lpv": 0,
+     "reach": 2364,
+     "cpm": 20.75,
+     "fat": 588.0,
+     "faturas": 4
+    },
+    {
+     "date": "2026-12-16",
+     "spend": 123.09,
+     "impressions": 7271,
+     "clicks": 49,
+     "lpv": 0,
+     "reach": 3926,
+     "cpm": 16.93,
+     "fat": 186.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-17",
+     "spend": 124.76,
+     "impressions": 7372,
+     "clicks": 40,
+     "lpv": 0,
+     "reach": 4265,
+     "cpm": 16.92,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 28.24,
+     "impressions": 1345,
+     "clicks": 4,
+     "lpv": 0,
+     "reach": 1011,
+     "cpm": 21.0,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
+   "campaign": "[RE] [Compra] [Quente] - ABO",
    "name": "[RE] AD-V: 16",
    "spend": 1325.57,
    "impressions": 74616,
@@ -125430,406 +126253,131 @@
    ]
   },
   {
-   "campaign": "[RE] [Compra] [Quente] - ABO",
-   "name": "[RE] AD-E: 17",
-   "spend": 1275.79,
-   "impressions": 91422,
-   "reach": 57701,
-   "freq": 1.58,
-   "cpm": 13.95,
-   "clicks": 526,
-   "ctr": 0.58,
-   "cpc": 2.43,
+   "campaign": "[RE] [Compra] [Frio] [Melhores Estáticos] [Cargos] - ABO",
+   "name": "[RE] AD-E: 01",
+   "spend": 1218.91,
+   "impressions": 70222,
+   "reach": 59941,
+   "freq": 1.17,
+   "cpm": 17.36,
+   "clicks": 631,
+   "ctr": 0.9,
+   "cpc": 1.93,
    "lpv": 0,
    "lpv_rate": 0.0,
-   "fat": 3028.0,
-   "faturas": 19,
-   "roas": 2.37,
+   "fat": 1715.0,
+   "faturas": 11,
+   "roas": 1.41,
    "merged": false,
    "copies_count": 0,
    "daily": [
     {
-     "date": "2026-08-01",
-     "spend": 12.78,
-     "impressions": 559,
-     "clicks": 4,
-     "lpv": 0,
-     "reach": 492,
-     "cpm": 22.86,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-02",
-     "spend": 3.65,
-     "impressions": 246,
-     "clicks": 4,
-     "lpv": 0,
-     "reach": 233,
-     "cpm": 14.84,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-04",
-     "spend": 5.5,
-     "impressions": 367,
-     "clicks": 2,
-     "lpv": 0,
-     "reach": 330,
-     "cpm": 14.99,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-05",
-     "spend": 2.66,
-     "impressions": 105,
-     "clicks": 2,
-     "lpv": 0,
-     "reach": 86,
-     "cpm": 25.33,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-07",
-     "spend": 3.77,
-     "impressions": 125,
-     "clicks": 1,
-     "lpv": 0,
-     "reach": 115,
-     "cpm": 30.16,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-08",
-     "spend": 2.81,
-     "impressions": 99,
-     "clicks": 0,
-     "lpv": 0,
-     "reach": 90,
-     "cpm": 28.38,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-09",
-     "spend": 1.4,
-     "impressions": 47,
-     "clicks": 0,
-     "lpv": 0,
-     "reach": 43,
-     "cpm": 29.79,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-10",
-     "spend": 4.71,
-     "impressions": 154,
-     "clicks": 0,
-     "lpv": 0,
-     "reach": 134,
-     "cpm": 30.58,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-11",
-     "spend": 12.39,
-     "impressions": 415,
-     "clicks": 2,
-     "lpv": 0,
-     "reach": 333,
-     "cpm": 29.85,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-12",
-     "spend": 38.46,
-     "impressions": 2407,
-     "clicks": 14,
-     "lpv": 0,
-     "reach": 1570,
-     "cpm": 15.98,
-     "fat": 294.0,
-     "faturas": 2
-    },
-    {
-     "date": "2026-08-13",
-     "spend": 34.09,
-     "impressions": 2840,
-     "clicks": 12,
-     "lpv": 0,
-     "reach": 1779,
-     "cpm": 12.0,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-14",
-     "spend": 37.56,
-     "impressions": 3262,
-     "clicks": 12,
-     "lpv": 0,
-     "reach": 2054,
-     "cpm": 11.52,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-15",
-     "spend": 33.65,
-     "impressions": 2828,
-     "clicks": 10,
-     "lpv": 0,
-     "reach": 1698,
-     "cpm": 11.9,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-16",
-     "spend": 63.07,
-     "impressions": 5006,
-     "clicks": 21,
-     "lpv": 0,
-     "reach": 3671,
-     "cpm": 12.6,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-17",
-     "spend": 71.17,
-     "impressions": 5715,
-     "clicks": 24,
-     "lpv": 0,
-     "reach": 3752,
-     "cpm": 12.45,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-18",
-     "spend": 47.65,
-     "impressions": 3744,
-     "clicks": 17,
-     "lpv": 0,
-     "reach": 2831,
-     "cpm": 12.73,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-19",
-     "spend": 38.23,
-     "impressions": 3493,
-     "clicks": 15,
-     "lpv": 0,
-     "reach": 2683,
-     "cpm": 10.94,
-     "fat": 147.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-08-20",
-     "spend": 37.56,
-     "impressions": 2756,
-     "clicks": 17,
-     "lpv": 0,
-     "reach": 2259,
-     "cpm": 13.63,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-21",
-     "spend": 48.66,
-     "impressions": 3870,
-     "clicks": 28,
-     "lpv": 0,
-     "reach": 3027,
-     "cpm": 12.57,
-     "fat": 147.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-08-22",
-     "spend": 37.41,
-     "impressions": 2732,
-     "clicks": 21,
-     "lpv": 0,
-     "reach": 2345,
-     "cpm": 13.69,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-23",
-     "spend": 35.94,
-     "impressions": 2786,
-     "clicks": 13,
-     "lpv": 0,
-     "reach": 2295,
-     "cpm": 12.9,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-24",
-     "spend": 15.3,
-     "impressions": 1179,
-     "clicks": 4,
-     "lpv": 0,
-     "reach": 1034,
-     "cpm": 12.98,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-25",
-     "spend": 1.12,
-     "impressions": 112,
-     "clicks": 0,
-     "lpv": 0,
-     "reach": 106,
-     "cpm": 10.0,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-26",
-     "spend": 1.99,
-     "impressions": 151,
-     "clicks": 2,
-     "lpv": 0,
-     "reach": 141,
-     "cpm": 13.18,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-08-27",
-     "spend": 0.13,
-     "impressions": 17,
-     "clicks": 0,
-     "lpv": 0,
-     "reach": 16,
-     "cpm": 7.65,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-08",
-     "spend": 14.79,
-     "impressions": 1001,
-     "clicks": 24,
-     "lpv": 0,
-     "reach": 624,
-     "cpm": 14.78,
-     "fat": 490.0,
-     "faturas": 2
-    },
-    {
      "date": "2026-12-09",
-     "spend": 49.82,
-     "impressions": 3304,
+     "spend": 26.84,
+     "impressions": 1472,
      "clicks": 20,
      "lpv": 0,
-     "reach": 1801,
-     "cpm": 15.08,
-     "fat": 0.0,
-     "faturas": 0
+     "reach": 1292,
+     "cpm": 18.23,
+     "fat": 147.0,
+     "faturas": 1
     },
     {
      "date": "2026-12-10",
-     "spend": 74.98,
-     "impressions": 5582,
-     "clicks": 28,
+     "spend": 68.61,
+     "impressions": 3890,
+     "clicks": 24,
      "lpv": 0,
-     "reach": 2814,
-     "cpm": 13.43,
-     "fat": 294.0,
-     "faturas": 2
-    },
-    {
-     "date": "2026-12-11",
-     "spend": 64.77,
-     "impressions": 5505,
-     "clicks": 31,
-     "lpv": 0,
-     "reach": 2599,
-     "cpm": 11.77,
-     "fat": 294.0,
-     "faturas": 2
-    },
-    {
-     "date": "2026-12-12",
-     "spend": 58.98,
-     "impressions": 4768,
-     "clicks": 29,
-     "lpv": 0,
-     "reach": 2487,
-     "cpm": 12.37,
-     "fat": 441.0,
-     "faturas": 3
-    },
-    {
-     "date": "2026-12-13",
-     "spend": 73.58,
-     "impressions": 5500,
-     "clicks": 33,
-     "lpv": 0,
-     "reach": 2819,
-     "cpm": 13.38,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-14",
-     "spend": 86.22,
-     "impressions": 6651,
-     "clicks": 32,
-     "lpv": 0,
-     "reach": 3408,
-     "cpm": 12.96,
+     "reach": 3153,
+     "cpm": 17.64,
      "fat": 147.0,
      "faturas": 1
     },
     {
-     "date": "2026-12-15",
-     "spend": 93.99,
-     "impressions": 4530,
-     "clicks": 39,
+     "date": "2026-12-11",
+     "spend": 161.4,
+     "impressions": 9319,
+     "clicks": 84,
      "lpv": 0,
-     "reach": 2364,
-     "cpm": 20.75,
-     "fat": 588.0,
+     "reach": 7680,
+     "cpm": 17.32,
+     "fat": 647.0,
      "faturas": 4
     },
     {
-     "date": "2026-12-16",
-     "spend": 123.08,
-     "impressions": 7269,
-     "clicks": 49,
+     "date": "2026-12-12",
+     "spend": 201.12,
+     "impressions": 11257,
+     "clicks": 121,
      "lpv": 0,
-     "reach": 3926,
-     "cpm": 16.93,
+     "reach": 9604,
+     "cpm": 17.86,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-13",
+     "spend": 221.13,
+     "impressions": 13265,
+     "clicks": 110,
+     "lpv": 0,
+     "reach": 11402,
+     "cpm": 16.67,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-14",
+     "spend": 219.97,
+     "impressions": 10176,
+     "clicks": 84,
+     "lpv": 0,
+     "reach": 8527,
+     "cpm": 21.61,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-15",
+     "spend": 150.04,
+     "impressions": 9556,
+     "clicks": 88,
+     "lpv": 0,
+     "reach": 8273,
+     "cpm": 15.7,
      "fat": 186.0,
      "faturas": 1
     },
     {
-     "date": "2026-12-17",
-     "spend": 43.92,
-     "impressions": 2297,
-     "clicks": 16,
+     "date": "2026-12-16",
+     "spend": 97.05,
+     "impressions": 6278,
+     "clicks": 55,
      "lpv": 0,
-     "reach": 1742,
-     "cpm": 19.12,
+     "reach": 5493,
+     "cpm": 15.46,
+     "fat": 294.0,
+     "faturas": 2
+    },
+    {
+     "date": "2026-12-17",
+     "spend": 57.74,
+     "impressions": 3972,
+     "clicks": 34,
+     "lpv": 0,
+     "reach": 3550,
+     "cpm": 14.54,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 15.01,
+     "impressions": 1037,
+     "clicks": 11,
+     "lpv": 0,
+     "reach": 967,
+     "cpm": 14.47,
      "fat": 0.0,
      "faturas": 0
     }
@@ -126105,126 +126653,6 @@
      "cpm": 0,
      "fat": 147.0,
      "faturas": 1
-    }
-   ]
-  },
-  {
-   "campaign": "[RE] [Compra] [Frio] [Melhores Estáticos] [Cargos] - ABO",
-   "name": "[RE] AD-E: 01",
-   "spend": 1166.78,
-   "impressions": 66462,
-   "reach": 56567,
-   "freq": 1.17,
-   "cpm": 17.55,
-   "clicks": 598,
-   "ctr": 0.9,
-   "cpc": 1.95,
-   "lpv": 0,
-   "lpv_rate": 0.0,
-   "fat": 1715.0,
-   "faturas": 11,
-   "roas": 1.47,
-   "merged": false,
-   "copies_count": 0,
-   "daily": [
-    {
-     "date": "2026-12-09",
-     "spend": 26.84,
-     "impressions": 1472,
-     "clicks": 20,
-     "lpv": 0,
-     "reach": 1292,
-     "cpm": 18.23,
-     "fat": 147.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-12-10",
-     "spend": 68.61,
-     "impressions": 3890,
-     "clicks": 24,
-     "lpv": 0,
-     "reach": 3153,
-     "cpm": 17.64,
-     "fat": 147.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-12-11",
-     "spend": 161.4,
-     "impressions": 9319,
-     "clicks": 84,
-     "lpv": 0,
-     "reach": 7680,
-     "cpm": 17.32,
-     "fat": 647.0,
-     "faturas": 4
-    },
-    {
-     "date": "2026-12-12",
-     "spend": 201.12,
-     "impressions": 11257,
-     "clicks": 121,
-     "lpv": 0,
-     "reach": 9604,
-     "cpm": 17.86,
-     "fat": 147.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-12-13",
-     "spend": 221.13,
-     "impressions": 13265,
-     "clicks": 110,
-     "lpv": 0,
-     "reach": 11402,
-     "cpm": 16.67,
-     "fat": 147.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-12-14",
-     "spend": 219.97,
-     "impressions": 10176,
-     "clicks": 84,
-     "lpv": 0,
-     "reach": 8527,
-     "cpm": 21.61,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-15",
-     "spend": 150.04,
-     "impressions": 9556,
-     "clicks": 88,
-     "lpv": 0,
-     "reach": 8273,
-     "cpm": 15.7,
-     "fat": 186.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-12-16",
-     "spend": 97.04,
-     "impressions": 6277,
-     "clicks": 55,
-     "lpv": 0,
-     "reach": 5493,
-     "cpm": 15.46,
-     "fat": 294.0,
-     "faturas": 2
-    },
-    {
-     "date": "2026-12-17",
-     "spend": 20.63,
-     "impressions": 1250,
-     "clicks": 12,
-     "lpv": 0,
-     "reach": 1143,
-     "cpm": 16.5,
-     "fat": 0.0,
-     "faturas": 0
     }
    ]
   },
@@ -131413,6 +131841,82 @@
    ]
   },
   {
+   "campaign": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
+   "name": "[RE] AD-V: 24",
+   "spend": 393.87,
+   "impressions": 17541,
+   "reach": 13584,
+   "freq": 1.29,
+   "cpm": 22.45,
+   "clicks": 272,
+   "ctr": 1.55,
+   "cpc": 1.45,
+   "lpv": 0,
+   "lpv_rate": 0.0,
+   "fat": 1127.0,
+   "faturas": 7,
+   "roas": 2.86,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-14",
+     "spend": 25.53,
+     "impressions": 1006,
+     "clicks": 20,
+     "lpv": 0,
+     "reach": 786,
+     "cpm": 25.38,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-15",
+     "spend": 100.25,
+     "impressions": 3942,
+     "clicks": 53,
+     "lpv": 0,
+     "reach": 2928,
+     "cpm": 25.43,
+     "fat": 294.0,
+     "faturas": 2
+    },
+    {
+     "date": "2026-12-16",
+     "spend": 111.38,
+     "impressions": 5187,
+     "clicks": 88,
+     "lpv": 0,
+     "reach": 3763,
+     "cpm": 21.47,
+     "fat": 245.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-17",
+     "spend": 110.31,
+     "impressions": 5638,
+     "clicks": 84,
+     "lpv": 0,
+     "reach": 4542,
+     "cpm": 19.57,
+     "fat": 441.0,
+     "faturas": 3
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 46.4,
+     "impressions": 1768,
+     "clicks": 27,
+     "lpv": 0,
+     "reach": 1565,
+     "cpm": 26.24,
+     "fat": 147.0,
+     "faturas": 1
+    }
+   ]
+  },
+  {
    "campaign": "[RE] [Compra] [Frio] [Novos Criativos] [Teste LAL] - ABO",
    "name": "[RE] AD-V: 08",
    "spend": 392.35,
@@ -135580,71 +136084,6 @@
    ]
   },
   {
-   "campaign": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
-   "name": "[RE] AD-V: 24",
-   "spend": 283.02,
-   "impressions": 12007,
-   "reach": 9171,
-   "freq": 1.31,
-   "cpm": 23.57,
-   "clicks": 199,
-   "ctr": 1.66,
-   "cpc": 1.42,
-   "lpv": 0,
-   "lpv_rate": 0.0,
-   "fat": 686.0,
-   "faturas": 4,
-   "roas": 2.42,
-   "merged": false,
-   "copies_count": 0,
-   "daily": [
-    {
-     "date": "2026-12-14",
-     "spend": 25.53,
-     "impressions": 1006,
-     "clicks": 20,
-     "lpv": 0,
-     "reach": 786,
-     "cpm": 25.38,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-15",
-     "spend": 100.25,
-     "impressions": 3942,
-     "clicks": 53,
-     "lpv": 0,
-     "reach": 2928,
-     "cpm": 25.43,
-     "fat": 294.0,
-     "faturas": 2
-    },
-    {
-     "date": "2026-12-16",
-     "spend": 111.37,
-     "impressions": 5186,
-     "clicks": 88,
-     "lpv": 0,
-     "reach": 3762,
-     "cpm": 21.48,
-     "fat": 245.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-12-17",
-     "spend": 45.87,
-     "impressions": 1873,
-     "clicks": 38,
-     "lpv": 0,
-     "reach": 1695,
-     "cpm": 24.49,
-     "fat": 147.0,
-     "faturas": 1
-    }
-   ]
-  },
-  {
    "campaign": "[PSI08] [Compra] [Quente] [Teste Criativos] [Estáticos] - ABO",
    "name": "[PSI] AD-E 03",
    "spend": 282.12,
@@ -136048,6 +136487,82 @@
    ]
   },
   {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 02B",
+   "spend": 243.5,
+   "impressions": 10060,
+   "reach": 8386,
+   "freq": 1.2,
+   "cpm": 24.2,
+   "clicks": 96,
+   "ctr": 0.95,
+   "cpc": 2.54,
+   "lpv": 0,
+   "lpv_rate": 0.0,
+   "fat": 500.0,
+   "faturas": 3,
+   "roas": 2.05,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-14",
+     "spend": 25.0,
+     "impressions": 1137,
+     "clicks": 12,
+     "lpv": 0,
+     "reach": 951,
+     "cpm": 21.99,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-15",
+     "spend": 43.07,
+     "impressions": 1433,
+     "clicks": 9,
+     "lpv": 0,
+     "reach": 1193,
+     "cpm": 30.06,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-16",
+     "spend": 65.24,
+     "impressions": 3016,
+     "clicks": 33,
+     "lpv": 0,
+     "reach": 2386,
+     "cpm": 21.63,
+     "fat": 206.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-17",
+     "spend": 80.16,
+     "impressions": 3269,
+     "clicks": 30,
+     "lpv": 0,
+     "reach": 2780,
+     "cpm": 24.52,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 30.03,
+     "impressions": 1205,
+     "clicks": 12,
+     "lpv": 0,
+     "reach": 1076,
+     "cpm": 24.92,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
    "campaign": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
    "name": "[RE] AD-V: 11 B",
    "spend": 231.8,
@@ -136296,6 +136811,82 @@
      "cpm": 37.79,
      "fat": 147.0,
      "faturas": 1
+    }
+   ]
+  },
+  {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-V: 24",
+   "spend": 231.29,
+   "impressions": 7815,
+   "reach": 6913,
+   "freq": 1.13,
+   "cpm": 29.59,
+   "clicks": 119,
+   "ctr": 1.52,
+   "cpc": 1.94,
+   "lpv": 0,
+   "lpv_rate": 0.0,
+   "fat": 500.0,
+   "faturas": 3,
+   "roas": 2.16,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-14",
+     "spend": 23.47,
+     "impressions": 882,
+     "clicks": 13,
+     "lpv": 0,
+     "reach": 759,
+     "cpm": 26.61,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-15",
+     "spend": 51.55,
+     "impressions": 1572,
+     "clicks": 30,
+     "lpv": 0,
+     "reach": 1436,
+     "cpm": 32.79,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-16",
+     "spend": 58.63,
+     "impressions": 2157,
+     "clicks": 28,
+     "lpv": 0,
+     "reach": 1875,
+     "cpm": 27.18,
+     "fat": 353.0,
+     "faturas": 2
+    },
+    {
+     "date": "2026-12-17",
+     "spend": 67.86,
+     "impressions": 2440,
+     "clicks": 36,
+     "lpv": 0,
+     "reach": 2127,
+     "cpm": 27.81,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 29.78,
+     "impressions": 764,
+     "clicks": 12,
+     "lpv": 0,
+     "reach": 716,
+     "cpm": 38.98,
+     "fat": 0.0,
+     "faturas": 0
     }
    ]
   },
@@ -136801,6 +137392,82 @@
    ]
   },
   {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 18C",
+   "spend": 214.51,
+   "impressions": 10651,
+   "reach": 8669,
+   "freq": 1.23,
+   "cpm": 20.14,
+   "clicks": 74,
+   "ctr": 0.69,
+   "cpc": 2.9,
+   "lpv": 0,
+   "lpv_rate": 0.0,
+   "fat": 294.0,
+   "faturas": 2,
+   "roas": 1.37,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-14",
+     "spend": 20.05,
+     "impressions": 1021,
+     "clicks": 6,
+     "lpv": 0,
+     "reach": 840,
+     "cpm": 19.64,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-15",
+     "spend": 45.67,
+     "impressions": 2316,
+     "clicks": 12,
+     "lpv": 0,
+     "reach": 1702,
+     "cpm": 19.72,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-16",
+     "spend": 66.04,
+     "impressions": 3578,
+     "clicks": 23,
+     "lpv": 0,
+     "reach": 2847,
+     "cpm": 18.46,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-17",
+     "spend": 60.21,
+     "impressions": 2821,
+     "clicks": 21,
+     "lpv": 0,
+     "reach": 2460,
+     "cpm": 21.34,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 22.54,
+     "impressions": 915,
+     "clicks": 12,
+     "lpv": 0,
+     "reach": 820,
+     "cpm": 24.63,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
    "campaign": "[RE] [Compra] [Quente] - ABO",
    "name": "[RE] AD-V: 11 A",
    "spend": 212.44,
@@ -137096,6 +137763,82 @@
    ]
   },
   {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 18D",
+   "spend": 199.14,
+   "impressions": 9282,
+   "reach": 7639,
+   "freq": 1.22,
+   "cpm": 21.45,
+   "clicks": 78,
+   "ctr": 0.84,
+   "cpc": 2.55,
+   "lpv": 0,
+   "lpv_rate": 0.0,
+   "fat": 294.0,
+   "faturas": 2,
+   "roas": 1.48,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-14",
+     "spend": 22.47,
+     "impressions": 1395,
+     "clicks": 13,
+     "lpv": 0,
+     "reach": 1117,
+     "cpm": 16.11,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-15",
+     "spend": 47.33,
+     "impressions": 2153,
+     "clicks": 16,
+     "lpv": 0,
+     "reach": 1718,
+     "cpm": 21.98,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-16",
+     "spend": 51.97,
+     "impressions": 2942,
+     "clicks": 18,
+     "lpv": 0,
+     "reach": 2343,
+     "cpm": 17.66,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-17",
+     "spend": 50.78,
+     "impressions": 1965,
+     "clicks": 17,
+     "lpv": 0,
+     "reach": 1704,
+     "cpm": 25.84,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 26.59,
+     "impressions": 827,
+     "clicks": 14,
+     "lpv": 0,
+     "reach": 757,
+     "cpm": 32.15,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
    "campaign": "[RE] [Compra] [Frio] [Novos Criativos] [Estáticos] - ABO",
    "name": "[RE] AD-E: 15",
    "spend": 195.19,
@@ -137253,6 +137996,82 @@
      "lpv": 0,
      "reach": 41404,
      "cpm": 4.27,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 03B",
+   "spend": 192.65,
+   "impressions": 7832,
+   "reach": 6288,
+   "freq": 1.25,
+   "cpm": 24.6,
+   "clicks": 54,
+   "ctr": 0.69,
+   "cpc": 3.57,
+   "lpv": 0,
+   "lpv_rate": 0.0,
+   "fat": 186.0,
+   "faturas": 1,
+   "roas": 0.97,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-14",
+     "spend": 23.26,
+     "impressions": 935,
+     "clicks": 5,
+     "lpv": 0,
+     "reach": 770,
+     "cpm": 24.88,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-15",
+     "spend": 46.8,
+     "impressions": 1771,
+     "clicks": 14,
+     "lpv": 0,
+     "reach": 1331,
+     "cpm": 26.43,
+     "fat": 186.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-16",
+     "spend": 53.23,
+     "impressions": 2598,
+     "clicks": 14,
+     "lpv": 0,
+     "reach": 2004,
+     "cpm": 20.49,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-17",
+     "spend": 52.19,
+     "impressions": 1905,
+     "clicks": 14,
+     "lpv": 0,
+     "reach": 1615,
+     "cpm": 27.4,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 17.17,
+     "impressions": 623,
+     "clicks": 7,
+     "lpv": 0,
+     "reach": 568,
+     "cpm": 27.56,
      "fat": 0.0,
      "faturas": 0
     }
@@ -137827,201 +138646,6 @@
    ]
   },
   {
-   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
-   "name": "[RE] AD-E: 02B",
-   "spend": 158.35,
-   "impressions": 6373,
-   "reach": 5246,
-   "freq": 1.21,
-   "cpm": 24.85,
-   "clicks": 61,
-   "ctr": 0.96,
-   "cpc": 2.6,
-   "lpv": 0,
-   "lpv_rate": 0.0,
-   "fat": 353.0,
-   "faturas": 2,
-   "roas": 2.23,
-   "merged": false,
-   "copies_count": 0,
-   "daily": [
-    {
-     "date": "2026-12-14",
-     "spend": 25.0,
-     "impressions": 1137,
-     "clicks": 12,
-     "lpv": 0,
-     "reach": 951,
-     "cpm": 21.99,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-15",
-     "spend": 43.07,
-     "impressions": 1433,
-     "clicks": 9,
-     "lpv": 0,
-     "reach": 1193,
-     "cpm": 30.06,
-     "fat": 147.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-12-16",
-     "spend": 65.24,
-     "impressions": 3015,
-     "clicks": 33,
-     "lpv": 0,
-     "reach": 2386,
-     "cpm": 21.64,
-     "fat": 206.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-12-17",
-     "spend": 25.04,
-     "impressions": 788,
-     "clicks": 7,
-     "lpv": 0,
-     "reach": 716,
-     "cpm": 31.78,
-     "fat": 0.0,
-     "faturas": 0
-    }
-   ]
-  },
-  {
-   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
-   "name": "[RE] AD-V: 24",
-   "spend": 157.43,
-   "impressions": 5275,
-   "reach": 4679,
-   "freq": 1.13,
-   "cpm": 29.84,
-   "clicks": 81,
-   "ctr": 1.54,
-   "cpc": 1.94,
-   "lpv": 0,
-   "lpv_rate": 0.0,
-   "fat": 500.0,
-   "faturas": 3,
-   "roas": 3.18,
-   "merged": false,
-   "copies_count": 0,
-   "daily": [
-    {
-     "date": "2026-12-14",
-     "spend": 23.47,
-     "impressions": 882,
-     "clicks": 13,
-     "lpv": 0,
-     "reach": 759,
-     "cpm": 26.61,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-15",
-     "spend": 51.55,
-     "impressions": 1572,
-     "clicks": 30,
-     "lpv": 0,
-     "reach": 1436,
-     "cpm": 32.79,
-     "fat": 147.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-12-16",
-     "spend": 58.63,
-     "impressions": 2157,
-     "clicks": 28,
-     "lpv": 0,
-     "reach": 1875,
-     "cpm": 27.18,
-     "fat": 353.0,
-     "faturas": 2
-    },
-    {
-     "date": "2026-12-17",
-     "spend": 23.78,
-     "impressions": 664,
-     "clicks": 10,
-     "lpv": 0,
-     "reach": 609,
-     "cpm": 35.81,
-     "fat": 0.0,
-     "faturas": 0
-    }
-   ]
-  },
-  {
-   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
-   "name": "[RE] AD-E: 18C",
-   "spend": 157.05,
-   "impressions": 8059,
-   "reach": 6399,
-   "freq": 1.26,
-   "cpm": 19.49,
-   "clicks": 53,
-   "ctr": 0.66,
-   "cpc": 2.96,
-   "lpv": 0,
-   "lpv_rate": 0.0,
-   "fat": 294.0,
-   "faturas": 2,
-   "roas": 1.87,
-   "merged": false,
-   "copies_count": 0,
-   "daily": [
-    {
-     "date": "2026-12-14",
-     "spend": 20.05,
-     "impressions": 1021,
-     "clicks": 6,
-     "lpv": 0,
-     "reach": 840,
-     "cpm": 19.64,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-15",
-     "spend": 45.67,
-     "impressions": 2316,
-     "clicks": 12,
-     "lpv": 0,
-     "reach": 1702,
-     "cpm": 19.72,
-     "fat": 147.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-12-16",
-     "spend": 66.04,
-     "impressions": 3578,
-     "clicks": 23,
-     "lpv": 0,
-     "reach": 2847,
-     "cpm": 18.46,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-17",
-     "spend": 25.29,
-     "impressions": 1144,
-     "clicks": 12,
-     "lpv": 0,
-     "reach": 1010,
-     "cpm": 22.11,
-     "fat": 147.0,
-     "faturas": 1
-    }
-   ]
-  },
-  {
    "campaign": "[Black Friday] [Alcance] [Lembretes] [Quente] - ABO",
    "name": "[Black] AD-E: É Hoje",
    "spend": 150.0,
@@ -138048,136 +138672,6 @@
      "lpv": 0,
      "reach": 92396,
      "cpm": 1.6,
-     "fat": 0.0,
-     "faturas": 0
-    }
-   ]
-  },
-  {
-   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
-   "name": "[RE] AD-E: 03B",
-   "spend": 144.26,
-   "impressions": 5877,
-   "reach": 4617,
-   "freq": 1.27,
-   "cpm": 24.55,
-   "clicks": 41,
-   "ctr": 0.7,
-   "cpc": 3.52,
-   "lpv": 0,
-   "lpv_rate": 0.0,
-   "fat": 186.0,
-   "faturas": 1,
-   "roas": 1.29,
-   "merged": false,
-   "copies_count": 0,
-   "daily": [
-    {
-     "date": "2026-12-14",
-     "spend": 23.26,
-     "impressions": 935,
-     "clicks": 5,
-     "lpv": 0,
-     "reach": 770,
-     "cpm": 24.88,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-15",
-     "spend": 46.8,
-     "impressions": 1771,
-     "clicks": 14,
-     "lpv": 0,
-     "reach": 1331,
-     "cpm": 26.43,
-     "fat": 186.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-12-16",
-     "spend": 53.23,
-     "impressions": 2598,
-     "clicks": 14,
-     "lpv": 0,
-     "reach": 2004,
-     "cpm": 20.49,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-17",
-     "spend": 20.97,
-     "impressions": 573,
-     "clicks": 8,
-     "lpv": 0,
-     "reach": 512,
-     "cpm": 36.6,
-     "fat": 0.0,
-     "faturas": 0
-    }
-   ]
-  },
-  {
-   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
-   "name": "[RE] AD-E: 18D",
-   "spend": 142.11,
-   "impressions": 7244,
-   "reach": 5846,
-   "freq": 1.24,
-   "cpm": 19.62,
-   "clicks": 49,
-   "ctr": 0.68,
-   "cpc": 2.9,
-   "lpv": 0,
-   "lpv_rate": 0.0,
-   "fat": 147.0,
-   "faturas": 1,
-   "roas": 1.03,
-   "merged": false,
-   "copies_count": 0,
-   "daily": [
-    {
-     "date": "2026-12-14",
-     "spend": 22.47,
-     "impressions": 1395,
-     "clicks": 13,
-     "lpv": 0,
-     "reach": 1117,
-     "cpm": 16.11,
-     "fat": 147.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-12-15",
-     "spend": 47.33,
-     "impressions": 2153,
-     "clicks": 16,
-     "lpv": 0,
-     "reach": 1718,
-     "cpm": 21.98,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-16",
-     "spend": 51.94,
-     "impressions": 2941,
-     "clicks": 18,
-     "lpv": 0,
-     "reach": 2343,
-     "cpm": 17.66,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-17",
-     "spend": 20.37,
-     "impressions": 755,
-     "clicks": 2,
-     "lpv": 0,
-     "reach": 668,
-     "cpm": 26.98,
      "fat": 0.0,
      "faturas": 0
     }
@@ -138667,6 +139161,60 @@
      "lpv": 0,
      "reach": 1959,
      "cpm": 20.68,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 42B",
+   "spend": 115.51,
+   "impressions": 5051,
+   "reach": 4151,
+   "freq": 1.22,
+   "cpm": 22.87,
+   "clicks": 53,
+   "ctr": 1.05,
+   "cpc": 2.18,
+   "lpv": 0,
+   "lpv_rate": 0.0,
+   "fat": 647.0,
+   "faturas": 4,
+   "roas": 5.6,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-16",
+     "spend": 36.69,
+     "impressions": 1574,
+     "clicks": 17,
+     "lpv": 0,
+     "reach": 1262,
+     "cpm": 23.31,
+     "fat": 353.0,
+     "faturas": 2
+    },
+    {
+     "date": "2026-12-17",
+     "spend": 55.64,
+     "impressions": 2443,
+     "clicks": 26,
+     "lpv": 0,
+     "reach": 1963,
+     "cpm": 22.78,
+     "fat": 294.0,
+     "faturas": 2
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 23.18,
+     "impressions": 1034,
+     "clicks": 10,
+     "lpv": 0,
+     "reach": 926,
+     "cpm": 22.42,
      "fat": 0.0,
      "faturas": 0
     }
@@ -139946,6 +140494,60 @@
    ]
   },
   {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 41A",
+   "spend": 88.17,
+   "impressions": 4293,
+   "reach": 3126,
+   "freq": 1.37,
+   "cpm": 20.54,
+   "clicks": 33,
+   "ctr": 0.77,
+   "cpc": 2.67,
+   "lpv": 0,
+   "lpv_rate": 0.0,
+   "fat": 186.0,
+   "faturas": 1,
+   "roas": 2.11,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-16",
+     "spend": 27.91,
+     "impressions": 1693,
+     "clicks": 9,
+     "lpv": 0,
+     "reach": 1127,
+     "cpm": 16.49,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-17",
+     "spend": 40.31,
+     "impressions": 1948,
+     "clicks": 20,
+     "lpv": 0,
+     "reach": 1460,
+     "cpm": 20.69,
+     "fat": 186.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 19.95,
+     "impressions": 652,
+     "clicks": 4,
+     "lpv": 0,
+     "reach": 539,
+     "cpm": 30.6,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
    "campaign": "[RE] [Compra] [Frio] [Novos Criativos] [Estáticos] - ABO",
    "name": "[RE] AD-E: 16",
    "spend": 85.78,
@@ -140219,6 +140821,60 @@
    ]
   },
   {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 42A",
+   "spend": 84.47,
+   "impressions": 3601,
+   "reach": 3051,
+   "freq": 1.18,
+   "cpm": 23.46,
+   "clicks": 27,
+   "ctr": 0.75,
+   "cpc": 3.13,
+   "lpv": 0,
+   "lpv_rate": 0.0,
+   "fat": 0.0,
+   "faturas": 0,
+   "roas": 0.0,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-16",
+     "spend": 33.18,
+     "impressions": 1665,
+     "clicks": 11,
+     "lpv": 0,
+     "reach": 1390,
+     "cpm": 19.93,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-17",
+     "spend": 38.41,
+     "impressions": 1415,
+     "clicks": 12,
+     "lpv": 0,
+     "reach": 1207,
+     "cpm": 27.14,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 12.88,
+     "impressions": 521,
+     "clicks": 4,
+     "lpv": 0,
+     "reach": 454,
+     "cpm": 24.72,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
    "campaign": "[RE] [Compra] [Quente] [RMKT] - ABO",
    "name": "[RE] AD-E: 20",
    "spend": 84.46,
@@ -140376,6 +141032,60 @@
      "lpv": 0,
      "reach": 285,
      "cpm": 78.37,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 41B",
+   "spend": 80.69,
+   "impressions": 2532,
+   "reach": 2134,
+   "freq": 1.19,
+   "cpm": 31.87,
+   "clicks": 20,
+   "ctr": 0.79,
+   "cpc": 4.03,
+   "lpv": 0,
+   "lpv_rate": 0.0,
+   "fat": 0.0,
+   "faturas": 0,
+   "roas": 0.0,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-16",
+     "spend": 33.38,
+     "impressions": 1219,
+     "clicks": 9,
+     "lpv": 0,
+     "reach": 977,
+     "cpm": 27.38,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-17",
+     "spend": 36.34,
+     "impressions": 1028,
+     "clicks": 4,
+     "lpv": 0,
+     "reach": 887,
+     "cpm": 35.35,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 10.97,
+     "impressions": 285,
+     "clicks": 7,
+     "lpv": 0,
+     "reach": 270,
+     "cpm": 38.49,
      "fat": 0.0,
      "faturas": 0
     }
@@ -141467,49 +142177,6 @@
    ]
   },
   {
-   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
-   "name": "[RE] AD-E: 42B",
-   "spend": 55.67,
-   "impressions": 2301,
-   "reach": 1900,
-   "freq": 1.21,
-   "cpm": 24.19,
-   "clicks": 26,
-   "ctr": 1.13,
-   "cpc": 2.14,
-   "lpv": 0,
-   "lpv_rate": 0.0,
-   "fat": 500.0,
-   "faturas": 3,
-   "roas": 8.98,
-   "merged": false,
-   "copies_count": 0,
-   "daily": [
-    {
-     "date": "2026-12-16",
-     "spend": 36.68,
-     "impressions": 1572,
-     "clicks": 17,
-     "lpv": 0,
-     "reach": 1262,
-     "cpm": 23.33,
-     "fat": 353.0,
-     "faturas": 2
-    },
-    {
-     "date": "2026-12-17",
-     "spend": 18.99,
-     "impressions": 729,
-     "clicks": 9,
-     "lpv": 0,
-     "reach": 638,
-     "cpm": 26.05,
-     "fat": 147.0,
-     "faturas": 1
-    }
-   ]
-  },
-  {
    "campaign": "[BF26] [LEAD] [Estáticos] [Quente] - ABO",
    "name": "[BF26] AD-E: 02",
    "spend": 55.4,
@@ -141888,49 +142555,6 @@
    ]
   },
   {
-   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
-   "name": "[RE] AD-E: 41B",
-   "spend": 49.51,
-   "impressions": 1602,
-   "reach": 1339,
-   "freq": 1.2,
-   "cpm": 30.9,
-   "clicks": 12,
-   "ctr": 0.75,
-   "cpc": 4.13,
-   "lpv": 0,
-   "lpv_rate": 0.0,
-   "fat": 0.0,
-   "faturas": 0,
-   "roas": 0.0,
-   "merged": false,
-   "copies_count": 0,
-   "daily": [
-    {
-     "date": "2026-12-16",
-     "spend": 33.38,
-     "impressions": 1219,
-     "clicks": 9,
-     "lpv": 0,
-     "reach": 977,
-     "cpm": 27.38,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-17",
-     "spend": 16.13,
-     "impressions": 383,
-     "clicks": 3,
-     "lpv": 0,
-     "reach": 362,
-     "cpm": 42.11,
-     "fat": 0.0,
-     "faturas": 0
-    }
-   ]
-  },
-  {
    "campaign": "[RE] [Compra] [Frio] [Melhores Estáticos] [ADV+] - CBO",
    "name": "[RE] AD-E: 17",
    "spend": 48.6,
@@ -142011,49 +142635,6 @@
      "lpv": 0,
      "reach": 1349,
      "cpm": 32.82,
-     "fat": 0.0,
-     "faturas": 0
-    }
-   ]
-  },
-  {
-   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
-   "name": "[RE] AD-E: 42A",
-   "spend": 47.37,
-   "impressions": 2183,
-   "reach": 1876,
-   "freq": 1.16,
-   "cpm": 21.7,
-   "clicks": 14,
-   "ctr": 0.64,
-   "cpc": 3.38,
-   "lpv": 0,
-   "lpv_rate": 0.0,
-   "fat": 0.0,
-   "faturas": 0,
-   "roas": 0.0,
-   "merged": false,
-   "copies_count": 0,
-   "daily": [
-    {
-     "date": "2026-12-16",
-     "spend": 33.18,
-     "impressions": 1665,
-     "clicks": 11,
-     "lpv": 0,
-     "reach": 1390,
-     "cpm": 19.93,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-17",
-     "spend": 14.19,
-     "impressions": 518,
-     "clicks": 3,
-     "lpv": 0,
-     "reach": 486,
-     "cpm": 27.39,
      "fat": 0.0,
      "faturas": 0
     }
@@ -142151,49 +142732,6 @@
      "lpv": 0,
      "reach": 0,
      "cpm": 17.14,
-     "fat": 0.0,
-     "faturas": 0
-    }
-   ]
-  },
-  {
-   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
-   "name": "[RE] AD-E: 41A",
-   "spend": 45.45,
-   "impressions": 2479,
-   "reach": 1780,
-   "freq": 1.39,
-   "cpm": 18.34,
-   "clicks": 21,
-   "ctr": 0.85,
-   "cpc": 2.16,
-   "lpv": 0,
-   "lpv_rate": 0.0,
-   "fat": 0.0,
-   "faturas": 0,
-   "roas": 0.0,
-   "merged": false,
-   "copies_count": 0,
-   "daily": [
-    {
-     "date": "2026-12-16",
-     "spend": 27.91,
-     "impressions": 1693,
-     "clicks": 9,
-     "lpv": 0,
-     "reach": 1127,
-     "cpm": 16.49,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-17",
-     "spend": 17.54,
-     "impressions": 786,
-     "clicks": 12,
-     "lpv": 0,
-     "reach": 653,
-     "cpm": 22.32,
      "fat": 0.0,
      "faturas": 0
     }
@@ -143189,6 +143727,82 @@
    ]
   },
   {
+   "campaign": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
+   "name": "[RE] AD-V: 23",
+   "spend": 31.72,
+   "impressions": 1524,
+   "reach": 1156,
+   "freq": 1.32,
+   "cpm": 20.82,
+   "clicks": 17,
+   "ctr": 1.12,
+   "cpc": 1.87,
+   "lpv": 0,
+   "lpv_rate": 0.0,
+   "fat": 294.0,
+   "faturas": 2,
+   "roas": 9.27,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-14",
+     "spend": 19.71,
+     "impressions": 1202,
+     "clicks": 12,
+     "lpv": 0,
+     "reach": 881,
+     "cpm": 16.4,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-15",
+     "spend": 2.35,
+     "impressions": 84,
+     "clicks": 2,
+     "lpv": 0,
+     "reach": 75,
+     "cpm": 27.98,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-16",
+     "spend": 4.02,
+     "impressions": 108,
+     "clicks": 1,
+     "lpv": 0,
+     "reach": 91,
+     "cpm": 37.22,
+     "fat": 0.0,
+     "faturas": 0
+    },
+    {
+     "date": "2026-12-17",
+     "spend": 5.49,
+     "impressions": 127,
+     "clicks": 1,
+     "lpv": 0,
+     "reach": 107,
+     "cpm": 43.23,
+     "fat": 147.0,
+     "faturas": 1
+    },
+    {
+     "date": "2026-12-18",
+     "spend": 0.15,
+     "impressions": 3,
+     "clicks": 1,
+     "lpv": 0,
+     "reach": 2,
+     "cpm": 50.0,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
    "campaign": "[CBC] [Vendas] [Carrinho] [Quente] - CBO",
    "name": "[CBC] AD-E: 04",
    "spend": 28.7,
@@ -143247,71 +143861,6 @@
      "lpv": 0,
      "reach": 710,
      "cpm": 30.04,
-     "fat": 0.0,
-     "faturas": 0
-    }
-   ]
-  },
-  {
-   "campaign": "[RE] [Compra] [Frio] [Novos Criativos] [Vídeos] - ABO",
-   "name": "[RE] AD-V: 23",
-   "spend": 26.47,
-   "impressions": 1400,
-   "reach": 1050,
-   "freq": 1.33,
-   "cpm": 18.91,
-   "clicks": 16,
-   "ctr": 1.14,
-   "cpc": 1.65,
-   "lpv": 0,
-   "lpv_rate": 0.0,
-   "fat": 147.0,
-   "faturas": 1,
-   "roas": 5.55,
-   "merged": false,
-   "copies_count": 0,
-   "daily": [
-    {
-     "date": "2026-12-14",
-     "spend": 19.71,
-     "impressions": 1202,
-     "clicks": 12,
-     "lpv": 0,
-     "reach": 881,
-     "cpm": 16.4,
-     "fat": 147.0,
-     "faturas": 1
-    },
-    {
-     "date": "2026-12-15",
-     "spend": 2.35,
-     "impressions": 84,
-     "clicks": 2,
-     "lpv": 0,
-     "reach": 75,
-     "cpm": 27.98,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-16",
-     "spend": 4.02,
-     "impressions": 108,
-     "clicks": 1,
-     "lpv": 0,
-     "reach": 91,
-     "cpm": 37.22,
-     "fat": 0.0,
-     "faturas": 0
-    },
-    {
-     "date": "2026-12-17",
-     "spend": 0.39,
-     "impressions": 6,
-     "clicks": 1,
-     "lpv": 0,
-     "reach": 3,
-     "cpm": 65.0,
      "fat": 0.0,
      "faturas": 0
     }
@@ -144136,6 +144685,70 @@
    ]
   },
   {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 54",
+   "spend": 1.67,
+   "impressions": 76,
+   "reach": 57,
+   "freq": 1.33,
+   "cpm": 21.97,
+   "clicks": 0,
+   "ctr": 0.0,
+   "cpc": 0,
+   "lpv": 0,
+   "lpv_rate": 0,
+   "fat": 0.0,
+   "faturas": 0,
+   "roas": 0.0,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-18",
+     "spend": 1.67,
+     "impressions": 76,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 57,
+     "cpm": 21.97,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 52",
+   "spend": 1.44,
+   "impressions": 52,
+   "reach": 23,
+   "freq": 2.26,
+   "cpm": 27.69,
+   "clicks": 0,
+   "ctr": 0.0,
+   "cpc": 0,
+   "lpv": 0,
+   "lpv_rate": 0,
+   "fat": 0.0,
+   "faturas": 0,
+   "roas": 0.0,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-18",
+     "spend": 1.44,
+     "impressions": 52,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 23,
+     "cpm": 27.69,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
    "campaign": "[PSI08] [Compra] [Quente] [Teste Criativos] [Estáticos] - ABO",
    "name": "[PSI] AD-E 07",
    "spend": 1.05,
@@ -144162,6 +144775,262 @@
      "lpv": 0,
      "reach": 0,
      "cpm": 9.21,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 49",
+   "spend": 1.05,
+   "impressions": 56,
+   "reach": 32,
+   "freq": 1.75,
+   "cpm": 18.75,
+   "clicks": 1,
+   "ctr": 1.79,
+   "cpc": 1.05,
+   "lpv": 0,
+   "lpv_rate": 0.0,
+   "fat": 0.0,
+   "faturas": 0,
+   "roas": 0.0,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-18",
+     "spend": 1.05,
+     "impressions": 56,
+     "clicks": 1,
+     "lpv": 0,
+     "reach": 32,
+     "cpm": 18.75,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 48",
+   "spend": 0.77,
+   "impressions": 37,
+   "reach": 33,
+   "freq": 1.12,
+   "cpm": 20.81,
+   "clicks": 1,
+   "ctr": 2.7,
+   "cpc": 0.77,
+   "lpv": 0,
+   "lpv_rate": 0.0,
+   "fat": 0.0,
+   "faturas": 0,
+   "roas": 0.0,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-18",
+     "spend": 0.77,
+     "impressions": 37,
+     "clicks": 1,
+     "lpv": 0,
+     "reach": 33,
+     "cpm": 20.81,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 50",
+   "spend": 0.72,
+   "impressions": 37,
+   "reach": 13,
+   "freq": 2.85,
+   "cpm": 19.46,
+   "clicks": 0,
+   "ctr": 0.0,
+   "cpc": 0,
+   "lpv": 0,
+   "lpv_rate": 0,
+   "fat": 0.0,
+   "faturas": 0,
+   "roas": 0.0,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-18",
+     "spend": 0.72,
+     "impressions": 37,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 13,
+     "cpm": 19.46,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 53",
+   "spend": 0.68,
+   "impressions": 59,
+   "reach": 24,
+   "freq": 2.46,
+   "cpm": 11.53,
+   "clicks": 0,
+   "ctr": 0.0,
+   "cpc": 0,
+   "lpv": 0,
+   "lpv_rate": 0,
+   "fat": 0.0,
+   "faturas": 0,
+   "roas": 0.0,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-18",
+     "spend": 0.68,
+     "impressions": 59,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 24,
+     "cpm": 11.53,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 51",
+   "spend": 0.46,
+   "impressions": 12,
+   "reach": 3,
+   "freq": 4.0,
+   "cpm": 38.33,
+   "clicks": 0,
+   "ctr": 0.0,
+   "cpc": 0,
+   "lpv": 0,
+   "lpv_rate": 0,
+   "fat": 0.0,
+   "faturas": 0,
+   "roas": 0.0,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-18",
+     "spend": 0.46,
+     "impressions": 12,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 3,
+     "cpm": 38.33,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 46",
+   "spend": 0.35,
+   "impressions": 25,
+   "reach": 3,
+   "freq": 8.33,
+   "cpm": 14.0,
+   "clicks": 0,
+   "ctr": 0.0,
+   "cpc": 0,
+   "lpv": 0,
+   "lpv_rate": 0,
+   "fat": 0.0,
+   "faturas": 0,
+   "roas": 0.0,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-18",
+     "spend": 0.35,
+     "impressions": 25,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 3,
+     "cpm": 14.0,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 47",
+   "spend": 0.31,
+   "impressions": 10,
+   "reach": 1,
+   "freq": 10.0,
+   "cpm": 31.0,
+   "clicks": 0,
+   "ctr": 0.0,
+   "cpc": 0,
+   "lpv": 0,
+   "lpv_rate": 0,
+   "fat": 0.0,
+   "faturas": 0,
+   "roas": 0.0,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-18",
+     "spend": 0.31,
+     "impressions": 10,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 1,
+     "cpm": 31.0,
+     "fat": 0.0,
+     "faturas": 0
+    }
+   ]
+  },
+  {
+   "campaign": "[RE] [Compra] [Frio] [Teste Criativo] [Cargos] - ABO",
+   "name": "[RE] AD-E: 55",
+   "spend": 0.2,
+   "impressions": 17,
+   "reach": 6,
+   "freq": 2.83,
+   "cpm": 11.76,
+   "clicks": 0,
+   "ctr": 0.0,
+   "cpc": 0,
+   "lpv": 0,
+   "lpv_rate": 0,
+   "fat": 0.0,
+   "faturas": 0,
+   "roas": 0.0,
+   "merged": false,
+   "copies_count": 0,
+   "daily": [
+    {
+     "date": "2026-12-18",
+     "spend": 0.2,
+     "impressions": 17,
+     "clicks": 0,
+     "lpv": 0,
+     "reach": 6,
+     "cpm": 11.76,
      "fat": 0.0,
      "faturas": 0
     }
@@ -144208,7 +145077,7 @@
   "reach": 0,
   "cpm": 0.0,
   "freq": 0.0,
-  "days": 17,
+  "days": 18,
   "pct_invest": 0.0,
   "cost_per_1k_reach": 0,
   "daily": [],
@@ -144253,15 +145122,15 @@
  "origins": [
   {
    "name": "Facebook Ads",
-   "faturas": 64,
-   "fat": 10388.0,
-   "nh": 9784.58
+   "faturas": 73,
+   "fat": 11750.0,
+   "nh": 11061.55
   },
   {
    "name": "Instagram — Bio",
-   "faturas": 9,
-   "fat": 1793.0,
-   "nh": 1700.17
+   "faturas": 10,
+   "fat": 1940.0,
+   "nh": 1836.61
   },
   {
    "name": "WhatsApp — Whats",
@@ -144301,17 +145170,17 @@
   },
   {
    "name": "Sem origem",
-   "faturas": 21,
-   "fat": 6456.16,
-   "nh": 5785.01
+   "faturas": 23,
+   "fat": 6750.16,
+   "nh": 6061.62
   }
  ],
  "products": [
   {
    "name": "Regulando as Emoções",
-   "faturas": 60,
-   "fat": 9270.0,
-   "units": 70,
+   "faturas": 71,
+   "fat": 10985.0,
+   "units": 83,
    "recorrente": false,
    "plataforma": "hubla"
   },
@@ -144340,18 +145209,18 @@
    "plataforma": "hubla"
   },
   {
-   "name": "O Mapa da Avaliação - Autismo",
-   "faturas": 6,
-   "fat": 1314.0,
-   "units": 14,
+   "name": "Curso Psi: 0-8",
+   "faturas": 8,
+   "fat": 1326.0,
+   "units": 8,
    "recorrente": false,
    "plataforma": "hubla"
   },
   {
-   "name": "Curso Psi: 0-8",
-   "faturas": 6,
-   "fat": 1032.0,
-   "units": 6,
+   "name": "O Mapa da Avaliação - Autismo",
+   "faturas": 5,
+   "fat": 1108.0,
+   "units": 12,
    "recorrente": false,
    "plataforma": "hubla"
   },
@@ -144388,8 +145257,8 @@
   },
   {
    "name": "Sul",
-   "faturas": 2,
-   "fat": 1294.0
+   "faturas": 3,
+   "fat": 1441.0
   },
   {
    "name": "Nordeste",
@@ -144408,8 +145277,8 @@
   },
   {
    "name": "Não informado",
-   "faturas": 84,
-   "fat": 17422.72
+   "faturas": 95,
+   "fat": 19078.72
   }
  ],
  "estados": [
@@ -144467,97 +145336,102 @@
    "uf": "GO",
    "faturas": 1,
    "fat": 147.0
+  },
+  {
+   "uf": "PR",
+   "faturas": 1,
+   "fat": 147.0
   }
  ],
  "payment_dist": [
   {
    "method": "Cartão de Crédito",
-   "count": 50,
-   "pct": 48.54
+   "count": 54,
+   "pct": 46.96
   },
   {
    "method": "PIX",
-   "count": 36,
-   "pct": 34.95
+   "count": 41,
+   "pct": 35.65
   },
   {
    "method": "Apple Pay",
-   "count": 10,
-   "pct": 9.71
+   "count": 12,
+   "pct": 10.43
   },
   {
    "method": "Google Pay",
-   "count": 4,
-   "pct": 3.88
+   "count": 5,
+   "pct": 4.35
   },
   {
    "method": "Boleto",
    "count": 3,
-   "pct": 2.91
+   "pct": 2.61
   }
  ],
  "parc_dist": [
   {
    "n": 1,
    "count": 17,
-   "pct": 34.0
+   "pct": 31.48
   },
   {
    "n": 2,
-   "count": 9,
-   "pct": 18.0
+   "count": 11,
+   "pct": 20.37
   },
   {
    "n": 3,
-   "count": 5,
-   "pct": 10.0
+   "count": 6,
+   "pct": 11.11
   },
   {
    "n": 4,
    "count": 2,
-   "pct": 4.0
+   "pct": 3.7
   },
   {
    "n": 5,
    "count": 2,
-   "pct": 4.0
+   "pct": 3.7
   },
   {
    "n": 6,
    "count": 3,
-   "pct": 6.0
+   "pct": 5.56
   },
   {
    "n": 8,
    "count": 2,
-   "pct": 4.0
+   "pct": 3.7
   },
   {
    "n": 10,
    "count": 1,
-   "pct": 2.0
+   "pct": 1.85
   },
   {
    "n": 12,
-   "count": 9,
-   "pct": 18.0
+   "count": 10,
+   "pct": 18.52
   }
  ],
  "ob_detail": [
   {
    "name": "Regulando as Emoções",
-   "count": 9,
-   "val": 1990.0
+   "count": 8,
+   "val": 1784.0
   },
   {
    "name": "Recursos Exclusivos Divertidamente 2",
-   "count": 9,
-   "val": 822.0
+   "count": 10,
+   "val": 861.0
   },
   {
    "name": "O Mapa da Avaliação - Autismo",
-   "count": 5,
-   "val": 706.0
+   "count": 6,
+   "val": 765.0
   }
  ],
  "insights": [
@@ -144565,53 +145439,53 @@
    "level": "positivo",
    "icon": "star",
    "tag": "ESCALAR AGORA",
-   "title": "RE · Quente: ROAS 2.43x — candidata ao escalonamento",
-   "body": "R$1,202 investidos geraram R$2,920 (18.0 vendas) com ROAS 2.43x. Frequência ainda controlada. Aumentar 15-20% do orçamento a cada 2-3 dias enquanto ROAS ≥ 3x."
+   "title": "RE · Quente: ROAS 2.28x — candidata ao escalonamento",
+   "body": "R$1,348 investidos geraram R$3,067 (19.0 vendas) com ROAS 2.28x. Frequência ainda controlada. Aumentar 15-20% do orçamento a cada 2-3 dias enquanto ROAS ≥ 3x."
   },
   {
    "level": "info",
    "icon": "funnel",
    "tag": "PORTFÓLIO",
-   "title": "RE lidera: ROAS 1.66x vs PSI 0.00x — priorizar alocação no RE",
-   "body": "Regulando as Emoções gerou R$11,260 (69 vendas, ticket R$163) vs PSI08 R$1,032 (6 vendas, ticket R$172). Dado o ROAS superior do RE, concentrar escala no RE enquanto testa novas campanhas PSI."
+   "title": "RE lidera: ROAS 1.69x vs PSI 0.00x — priorizar alocação no RE",
+   "body": "Regulando as Emoções gerou R$12,769 (79 vendas, ticket R$162) vs PSI08 R$1,326 (8 vendas, ticket R$166). Dado o ROAS superior do RE, concentrar escala no RE enquanto testa novas campanhas PSI."
   },
   {
    "level": "positivo",
    "icon": "plus",
    "tag": "ORDER BUMP",
-   "title": "Order Bumps adicionam +10% ao faturamento — 23 compras complementares",
-   "body": "23 order bumps aceitos em 103 faturas (22.3% de adesão), adicionando R$2,440 ao faturamento."
+   "title": "Order Bumps adicionam +9% ao faturamento — 24 compras complementares",
+   "body": "24 order bumps aceitos em 115 faturas (20.9% de adesão), adicionando R$2,332 ao faturamento."
   },
   {
    "level": "atencao",
    "icon": "cart",
    "tag": "RECUPERAÇÃO",
-   "title": "63 carrinhos abandonados — R$14,672 em receita potencial",
-   "body": "Taxa de conversão do checkout: 62.0% (103 compras / 166 checkouts). Sequência de WhatsApp + e-mail em 1h-24h pode recuperar 15-30% dos leads."
+   "title": "68 carrinhos abandonados — R$15,250 em receita potencial",
+   "body": "Taxa de conversão do checkout: 62.8% (115 compras / 183 checkouts). Sequência de WhatsApp + e-mail em 1h-24h pode recuperar 15-30% dos leads."
   },
   {
    "level": "positivo",
    "icon": "cash",
    "tag": "CPM EFICIENTE",
-   "title": "CPM médio do RE em R$17 — custo de entrega eficiente",
+   "title": "CPM médio do RE em R$18 — custo de entrega eficiente",
    "body": "CPM abaixo de R$20 indica boa relevância. Aproveitar para escalar 15-20%/semana."
   },
   {
    "level": "info",
    "icon": "profit",
    "tag": "MARGEM",
-   "title": "Margem líquida (após Hubla): 93.3% — R$22,378 de 103 vendas",
-   "body": "De R$23,988 faturados, R$22,378 chega líquido (margem 93.3%). Com R$6,764 em mídia, o lucro operacional é R$15,614 (ROI 231%). Para cada R$1 investido, retornam R$3.55."
+   "title": "Margem líquida (após Hubla): 93.3% — R$24,068 de 115 vendas",
+   "body": "De R$25,791 faturados, R$24,068 chega líquido (margem 93.3%). Com R$7,568 em mídia, o lucro operacional é R$16,500 (ROI 218%). Para cada R$1 investido, retornam R$3.41."
   }
  ],
  "fb_split": {
   "frio": {
-   "faturas": 46,
-   "fat": 7468.0
+   "faturas": 54,
+   "fat": 8683.0
   },
   "quente": {
-   "faturas": 18,
-   "fat": 2920.0
+   "faturas": 19,
+   "fat": 3067.0
   },
   "outros": {
    "faturas": 0,
@@ -144619,10 +145493,10 @@
   }
  },
  "_validation": {
-  "period_label": "01 a 17 de dezembro de 2026",
+  "period_label": "01 a 18 de dezembro de 2026",
   "period_start": "2026-12-01",
-  "period_end": "2026-12-17",
-  "generated_at": "2026-12-17 09:36:44",
+  "period_end": "2026-12-18",
+  "generated_at": "2026-12-18 09:21:36",
   "checks": [
    {
     "name": "Período cobre mês corrente",
@@ -144634,29 +145508,29 @@
    {
     "name": "Faturas RE (XLSX → JSON)",
     "ok": true,
-    "expected": 69,
-    "got": 69,
+    "expected": 79,
+    "got": 79,
     "critical": true
    },
    {
     "name": "Faturas PSI (XLSX → JSON)",
     "ok": true,
-    "expected": 6,
-    "got": 6,
+    "expected": 8,
+    "got": 8,
     "critical": true
    },
    {
     "name": "Faturamento RE bruto",
     "ok": true,
-    "expected": 11260.0,
-    "got": 11260.0,
+    "expected": 12769.0,
+    "got": 12769.0,
     "critical": true
    },
    {
     "name": "Faturamento PSI bruto",
     "ok": true,
-    "expected": 1032.0,
-    "got": 1032.0,
+    "expected": 1326.0,
+    "got": 1326.0,
     "critical": true
    },
    {
@@ -144683,13 +145557,13 @@
    {
     "name": "Soma daily[mês] == totals.fat",
     "ok": true,
-    "expected": 23987.78,
-    "got": 23987.78,
+    "expected": 25790.78,
+    "got": 25790.78,
     "critical": false
    }
   ],
   "warnings": [
-   "PSI tem 6 vendas mas spend=0. Confira se DADOS PSI08.csv tem dados do mês corrente."
+   "PSI tem 8 vendas mas spend=0. Confira se DADOS PSI08.csv tem dados do mês corrente."
   ]
  }
 }
