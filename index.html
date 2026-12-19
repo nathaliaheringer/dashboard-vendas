@@ -2709,11 +2709,11 @@ function getPdBenchmarks(pd){
  if(pd.benchmarks)return pd.benchmarks;
  var tk=pd.ticket||pd.fat/Math.max(1,pd.faturas)||197;
  return {ticket:tk,
-  ctr:{bom:1.5,media:1.0,gargalo:0.5},
-  connect:{bom:90,media:80,gargalo:70},
-  initiate:{bom:30,media:20,gargalo:10},
-  pagamento:{bom:15,media:10,gargalo:5},
-  conversao:{bom:4.0,media:2.0,gargalo:1.0}};
+  ctr:{bom:0.8,media:0.5,gargalo:0.5},
+  connect:{bom:90,media:80,gargalo:80},
+  initiate:{bom:7.5,media:5,gargalo:5},
+  pagamento:{bom:55,media:45,gargalo:45},
+  conversao:{bom:5.0,media:3.0,gargalo:3.0}};
 }
 function renderFunPick(){
  var el=document.getElementById('funPick'),h='';

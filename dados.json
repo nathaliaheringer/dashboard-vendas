@@ -6,7 +6,7 @@
   "days_elapsed": 19,
   "days_month": 31
  },
- "_v": 1797691211133,
+ "_v": 1797692948848,
  "totals": {
   "spend": 8992.42,
   "spend_sales": 8992.42,
@@ -106882,29 +106882,29 @@
    "benchmarks": {
     "ticket": 147,
     "ctr": {
-     "bom": 1.5,
-     "media": 1.0,
+     "bom": 0.8,
+     "media": 0.5,
      "gargalo": 0.5
     },
     "connect": {
      "bom": 90,
      "media": 80,
-     "gargalo": 70
+     "gargalo": 80
     },
     "initiate": {
-     "bom": 30,
-     "media": 20,
-     "gargalo": 10
-    },
-    "pagamento": {
-     "bom": 15,
-     "media": 10,
+     "bom": 7.5,
+     "media": 5,
      "gargalo": 5
     },
+    "pagamento": {
+     "bom": 55,
+     "media": 45,
+     "gargalo": 45
+    },
     "conversao": {
-     "bom": 4.0,
-     "media": 2.0,
-     "gargalo": 1.0
+     "bom": 5.0,
+     "media": 3.0,
+     "gargalo": 3.0
     }
    },
    "pay_dist": [
@@ -107087,29 +107087,29 @@
    "benchmarks": {
     "ticket": 297,
     "ctr": {
-     "bom": 1.5,
-     "media": 1.0,
+     "bom": 0.8,
+     "media": 0.5,
      "gargalo": 0.5
     },
     "connect": {
      "bom": 90,
      "media": 80,
-     "gargalo": 70
+     "gargalo": 80
     },
     "initiate": {
-     "bom": 20,
-     "media": 12,
+     "bom": 7.5,
+     "media": 5,
      "gargalo": 5
     },
     "pagamento": {
-     "bom": 10,
-     "media": 6,
-     "gargalo": 3
+     "bom": 55,
+     "media": 45,
+     "gargalo": 45
     },
     "conversao": {
-     "bom": 2.5,
-     "media": 1.2,
-     "gargalo": 0.6
+     "bom": 5.0,
+     "media": 3.0,
+     "gargalo": 3.0
     }
    },
    "pay_dist": [
@@ -107256,29 +107256,29 @@
    "benchmarks": {
     "ticket": 108,
     "ctr": {
-     "bom": 1.5,
-     "media": 1.0,
+     "bom": 0.8,
+     "media": 0.5,
      "gargalo": 0.5
     },
     "connect": {
      "bom": 90,
      "media": 80,
-     "gargalo": 70
+     "gargalo": 80
     },
     "initiate": {
-     "bom": 30,
-     "media": 20,
-     "gargalo": 10
-    },
-    "pagamento": {
-     "bom": 15,
-     "media": 10,
+     "bom": 7.5,
+     "media": 5,
      "gargalo": 5
     },
+    "pagamento": {
+     "bom": 55,
+     "media": 45,
+     "gargalo": 45
+    },
     "conversao": {
-     "bom": 4.0,
-     "media": 2.0,
-     "gargalo": 1.0
+     "bom": 5.0,
+     "media": 3.0,
+     "gargalo": 3.0
     }
    },
    "pay_dist": [
@@ -146285,7 +146285,7 @@
   "period_label": "01 a 19 de dezembro de 2026",
   "period_start": "2026-12-01",
   "period_end": "2026-12-19",
-  "generated_at": "2026-12-19 11:40:11",
+  "generated_at": "2026-12-19 12:09:08",
   "checks": [
    {
     "name": "Período cobre mês corrente",

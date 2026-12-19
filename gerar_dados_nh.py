@@ -1908,20 +1908,20 @@ def prod_week_rows(day_fat_d, day_c_d, camp_set, nh_ratio=0.94):
     return rows
 
 re_benchmarks={
-    "ticket":147,"ctr":{"bom":1.5,"media":1.0,"gargalo":0.5},
-    "connect":{"bom":90,"media":80,"gargalo":70},"initiate":{"bom":30,"media":20,"gargalo":10},
-    "pagamento":{"bom":15,"media":10,"gargalo":5},"conversao":{"bom":4.0,"media":2.0,"gargalo":1.0}
+    "ticket":147,"ctr":{"bom":0.8,"media":0.5,"gargalo":0.5},
+    "connect":{"bom":90,"media":80,"gargalo":80},"initiate":{"bom":7.5,"media":5,"gargalo":5},
+    "pagamento":{"bom":55,"media":45,"gargalo":45},"conversao":{"bom":5.0,"media":3.0,"gargalo":3.0}
 }
 # IFE: ticket baixo (ticket médio real do funil), parâmetros de funil iguais aos do RE.
 ife_benchmarks={
-    "ticket":round(ife_ticket) if ife_ticket else 97,"ctr":{"bom":1.5,"media":1.0,"gargalo":0.5},
-    "connect":{"bom":90,"media":80,"gargalo":70},"initiate":{"bom":30,"media":20,"gargalo":10},
-    "pagamento":{"bom":15,"media":10,"gargalo":5},"conversao":{"bom":4.0,"media":2.0,"gargalo":1.0}
+    "ticket":round(ife_ticket) if ife_ticket else 97,"ctr":{"bom":0.8,"media":0.5,"gargalo":0.5},
+    "connect":{"bom":90,"media":80,"gargalo":80},"initiate":{"bom":7.5,"media":5,"gargalo":5},
+    "pagamento":{"bom":55,"media":45,"gargalo":45},"conversao":{"bom":5.0,"media":3.0,"gargalo":3.0}
 }
 psi_benchmarks={
-    "ticket":297,"ctr":{"bom":1.5,"media":1.0,"gargalo":0.5},
-    "connect":{"bom":90,"media":80,"gargalo":70},"initiate":{"bom":20,"media":12,"gargalo":5},
-    "pagamento":{"bom":10,"media":6,"gargalo":3},"conversao":{"bom":2.5,"media":1.2,"gargalo":0.6}
+    "ticket":297,"ctr":{"bom":0.8,"media":0.5,"gargalo":0.5},
+    "connect":{"bom":90,"media":80,"gargalo":80},"initiate":{"bom":7.5,"media":5,"gargalo":5},
+    "pagamento":{"bom":55,"media":45,"gargalo":45},"conversao":{"bom":5.0,"media":3.0,"gargalo":3.0}
 }
 
 # ── Per-product OB detail arrays ──────────────────────────────────
